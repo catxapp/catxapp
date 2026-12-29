@@ -8,6 +8,11 @@ enum AppTab: Hashable {
     case settings
 }
 
+enum EarlyProTrialBannerDismissal {
+    static let dismissedAtKey = "earlyProTrialBanner.dismissedAt"
+    static let hideDuration: TimeInterval = 7 * 24 * 60 * 60
+}
+
 @MainActor
 @Observable
 final class AppModel {
@@ -41,6 +46,12 @@ final class AppModel {
     private var reviewAfterInvoice = false
     /// Paywall, the Pro question, or a billing problem in this launch. Skip the rating sheet.
     private var blockedReviewThisSession = false
+    /// Last time the Search Pro-trial banner was closed. Hidden for 7 days after a dismiss.
+    private(set) var earlyProTrialBannerDismissedAt: Date? = {
+        let stored = UserDefaults.standard.double(forKey: EarlyProTrialBannerDismissal.dismissedAtKey)
+        guard stored > 0 else { return nil }
+        return Date(timeIntervalSince1970: stored)
+    }()
 
     func bootstrap() async {
         freeLookups.refreshIfNeeded()
@@ -105,6 +116,7 @@ final class AppModel {
     }
 
     /// Call when the user successfully views a converter price. Consumes a free lookup when not subscribed.
+    /// Search uses `usedThisWeek` from that lookup to show the trial banner. A successful lookup does not auto-present the trial sheet.
     @discardableResult
     func recordSuccessfulLookup() -> Bool {
         if subscription.hasLookupAccess {
@@ -118,6 +130,28 @@ final class AppModel {
         }
         AppReviewPrompt.recordSuccessfulLookup(allowPrompt: canAskForReview && freeLookups.hasRemaining)
         return true
+    }
+
+    /// Free users see the Search trial banner after the first successful lookup this week, unless they dismissed it.
+    var showsEarlyProTrialBanner: Bool {
+        guard !subscription.isSubscribed else { return false }
+        guard freeLookups.usedThisWeek >= 1 else { return false }
+        if let dismissedAt = earlyProTrialBannerDismissedAt,
+           Date().timeIntervalSince(dismissedAt) < EarlyProTrialBannerDismissal.hideDuration {
+            return false
+        }
+        return true
+    }
+
+    /// The weekly free-lookups caption opens the Pro trial paywall when 2 or fewer lookups remain.
+    var freeLookupsCaptionOpensTrial: Bool {
+        !subscription.isSubscribed && freeLookups.remaining <= 2
+    }
+
+    func dismissEarlyProTrialBanner() {
+        let now = Date()
+        earlyProTrialBannerDismissedAt = now
+        UserDefaults.standard.set(now.timeIntervalSince1970, forKey: EarlyProTrialBannerDismissal.dismissedAtKey)
     }
 
     func presentAddToCart(_ converter: CatalyticConverter) {

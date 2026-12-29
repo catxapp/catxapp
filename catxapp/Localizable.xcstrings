@@ -1296,6 +1296,34 @@
         }
       }
     },
+    "3 days of Pro free" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 days of Pro free"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 días de Pro gratis"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 días de Pro gratis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 dni Pro za darmo"
+          }
+        }
+      }
+    },
     "30 days" : {
       "localizations" : {
         "en" : {
@@ -6823,6 +6851,34 @@
         }
       }
     },
+    "Opens the Pro trial" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the Pro trial"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la prueba Pro"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la prueba Pro"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwiera okres próbny Pro"
+          }
+        }
+      }
+    },
     "Optional" : {
       "localizations" : {
         "en" : {
@@ -9718,6 +9774,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nielimitowane wyszukiwanie kodów"
+          }
+        }
+      }
+    },
+    "Unlimited lookups, cart, invoices" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlimited lookups, cart, invoices"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Búsquedas ilimitadas, carrito y facturas"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Búsquedas ilimitadas, carrito y facturas"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nielimitowane wyszukiwania, koszyk i faktury"
           }
         }
       }

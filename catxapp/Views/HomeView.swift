@@ -32,6 +32,18 @@ struct HomeView: View {
                     TrialEndingBanner(message: trialMessage)
                 }
 
+                if app.showsEarlyProTrialBanner {
+                    EarlyProTrialBanner(
+                        onStartTrial: {
+                            dismissSearchKeyboard()
+                            app.presentPaywall(focus: .pro)
+                        },
+                        onDismiss: {
+                            app.dismissEarlyProTrialBanner()
+                        }
+                    )
+                }
+
                 searchSection
 
                 scrollableContent
@@ -50,7 +62,10 @@ struct HomeView: View {
             }
             .background(Color(.systemGroupedBackground))
             .scrollDismissesKeyboard(.immediately)
-            .onAppear(perform: consumePendingSearch)
+            .onAppear {
+                app.freeLookups.refreshIfNeeded()
+                consumePendingSearch()
+            }
             .onChange(of: app.pendingSearchCode) { _, _ in
                 consumePendingSearch()
             }
@@ -109,15 +124,7 @@ struct HomeView: View {
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 } else if !app.subscription.isSubscribed {
-                    if app.freeLookups.hasRemaining {
-                        Text("\(app.freeLookups.remaining) free lookups left this week")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                    } else {
-                        Text("Free lookups used — subscribe to continue")
-                            .font(.caption)
-                            .foregroundStyle(.orange)
-                    }
+                    freeLookupsCaption
                 }
                 Spacer()
             }
@@ -323,6 +330,34 @@ struct HomeView: View {
 
     private var shouldShowDetail: Bool {
         !isSearchSubmitted || selectedResultCode != nil
+    }
+
+    @ViewBuilder
+    private var freeLookupsCaption: some View {
+        let remaining = app.freeLookups.remaining
+        let label = remaining > 0
+            ? L("\(remaining) free lookups left this week")
+            : L("Free lookups used — subscribe to continue")
+        let color: Color = remaining > 0
+            ? (app.freeLookupsCaptionOpensTrial ? Color.accentColor : Color.secondary)
+            : Color.orange
+
+        if app.freeLookupsCaptionOpensTrial {
+            Button {
+                dismissSearchKeyboard()
+                app.presentPaywall(focus: .pro)
+            } label: {
+                Text(label)
+                    .font(.caption)
+                    .foregroundStyle(color)
+            }
+            .buttonStyle(.plain)
+            .accessibilityHint(L("Opens the Pro trial"))
+        } else {
+            Text(label)
+                .font(.caption)
+                .foregroundStyle(color)
+        }
     }
 
     private var lockedMarketStrip: some View {
