@@ -19,6 +19,17 @@ final class CartStore {
         quantity: Int,
         integrityPercent: Double
     ) {
+        let trimmedCode = code.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !trimmedCode.isEmpty,
+           let index = items.firstIndex(where: {
+               $0.code.trimmingCharacters(in: .whitespacesAndNewlines)
+                   .localizedCaseInsensitiveCompare(trimmedCode) == .orderedSame
+           }) {
+            items[index].quantity += max(1, quantity)
+            persist()
+            return
+        }
+
         items.append(CartItem(
             code: code,
             category: category,
@@ -50,6 +61,22 @@ final class CartStore {
             updated.quantity = quantity
             items[index] = updated
         }
+        persist()
+    }
+
+    func updateDetails(
+        for item: CartItem,
+        brand: String,
+        unitPrice: Double,
+        integrityPercent: Double
+    ) {
+        guard let index = items.firstIndex(where: { $0.id == item.id }) else { return }
+        var updated = items[index]
+        let trimmedBrand = brand.trimmingCharacters(in: .whitespacesAndNewlines)
+        updated.category = trimmedBrand.isEmpty ? "Unknown" : trimmedBrand
+        updated.unitPrice = max(0, unitPrice)
+        updated.integrityPercent = min(100, max(0, integrityPercent))
+        items[index] = updated
         persist()
     }
 
@@ -130,6 +157,7 @@ final class CartStore {
         var updatedCount = 0
         for index in items.indices {
             let code = items[index].code
+            guard !items[index].isManual else { continue }
             guard let price = priceForCode(code) else { continue }
             items[index].unitPrice = price.rounded()
             updatedCount += 1

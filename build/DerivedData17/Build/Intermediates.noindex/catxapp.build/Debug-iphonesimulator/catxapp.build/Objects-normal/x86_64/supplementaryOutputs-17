@@ -1,0 +1,30 @@
+{
+  "/Users/qf/Documents/catxapp/catxapp/Views/MainTabView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/ManualAddToCartSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/PGMMarketStripView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/PaywallView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.swiftdeps"
+  }
+}

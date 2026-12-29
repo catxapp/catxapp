@@ -1,0 +1,30 @@
+{
+  "/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/KitcoPriceClient.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/PGMHTMLFetcher.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.swiftdeps"
+  }
+}

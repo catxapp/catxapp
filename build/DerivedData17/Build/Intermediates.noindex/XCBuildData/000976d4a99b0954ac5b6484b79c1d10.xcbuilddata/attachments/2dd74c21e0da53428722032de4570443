@@ -1,0 +1,499 @@
+{
+  "" : {
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-primary.dia",
+    "emit-module-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-primary-emit-module.dia",
+    "pch" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-primary.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/AppModel.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppModel~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Models/CatalyticConverter.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalyticConverter~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Models/Client.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Client~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/AppReviewPrompt.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppReviewPrompt~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/BullionRatesPriceClient.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BullionRatesPriceClient~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/CartStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogSearchIndex~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatalogStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/ClientsStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/FreeLookupQuota.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/FreeLookupQuota~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/InvoiceArchiveStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoiceArchiveStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/InvoicePDFExporter.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicePDFExporter~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/KitcoPriceClient.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KitcoPriceClient~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/PGMHTMLFetcher.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMHTMLFetcher~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/PGMPriceService.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMPriceService~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/PriceCalculator.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PriceCalculator~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/RecentSearchStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/RecentSearchStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/SavedCartPDFExporter.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPDFExporter~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/SavedCartsStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/SettingsStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/SubscriptionManager.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Support/AppLinks.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Support/AppTheme.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppTheme~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Support/KeyboardDismiss.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeyboardDismiss~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Support/KeychainStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/KeychainStore~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/AddToCartSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/AdjustCartTotalSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/BillingIssueBanner.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/BillingIssueBanner~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/CartView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/CatXappWordmark.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CatXappWordmark~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/ClientEditSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientEditSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/ClientsView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ClientsView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/GenerateInvoiceSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/GenerateInvoiceSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/HighlightedSearchText.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HighlightedSearchText~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/HomeView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/HomeView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/InvoicesView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/InvoicesView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/LaunchSplashView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/LaunchSplashView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/MainTabView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/MainTabView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/ManualAddToCartSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ManualAddToCartSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/PGMMarketStripView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PGMMarketStripView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/PaywallView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PaywallView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/PricingSettingsView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/PricingSettingsView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/SaveCartSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SaveCartSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/SavedCartPreviewSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartPreviewSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/SavedCartsView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/SettingsView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/SignatureCaptureSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SignatureCaptureSheet~partial.swiftmodule"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/catxappApp.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp.dia",
+    "index-unit-output-path" : "/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp.o",
+    "llvm-bc" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp.bc",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp.swiftdeps",
+    "swiftmodule" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxappApp~partial.swiftmodule"
+  }
+}

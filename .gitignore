@@ -1,0 +1,5 @@
+# App Store Connect API credentials — never commit
+AuthKey_*.p8
+asc-reports.env
+.config.env
+**/config.env

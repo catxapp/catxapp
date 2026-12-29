@@ -24,6 +24,12 @@ struct MainTabView: View {
                 }
                 .tag(AppTab.search)
 
+            MetalsView()
+                .tabItem {
+                    Label("Metals", systemImage: "chart.line.uptrend.xyaxis")
+                }
+                .tag(AppTab.metals)
+
             CartView()
                 .tabItem {
                     Label("Cart", systemImage: "cart")
@@ -31,14 +37,25 @@ struct MainTabView: View {
                 .tag(AppTab.cart)
                 .cartBadge(app.cart.totalQuantity)
 
+            ClientsView()
+                .tabItem {
+                    Label("Clients", systemImage: "person.2")
+                }
+                .tag(AppTab.clients)
+
             SettingsView()
                 .tabItem {
                     Label("Settings", systemImage: "gearshape")
                 }
                 .tag(AppTab.settings)
         }
-        .sheet(isPresented: $app.showPaywall) {
+        .sheet(isPresented: $app.showPaywall, onDismiss: {
+            app.considerProExitFeedback()
+        }) {
             PaywallView()
+        }
+        .sheet(isPresented: $app.showProExitFeedback) {
+            ProExitFeedbackSheet()
         }
         .sheet(item: $app.addToCartConverter) { converter in
             AddToCartSheet(converter: converter)

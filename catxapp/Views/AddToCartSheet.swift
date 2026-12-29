@@ -8,6 +8,7 @@ struct AddToCartSheet: View {
 
     @State private var priceText = ""
     @State private var quantityText = "1"
+    @State private var integrityText = "100"
     @State private var integrityValue: Double = 100
     @State private var validationMessage: String?
 
@@ -57,6 +58,7 @@ struct AddToCartSheet: View {
                 priceText = String(format: "%.0f", price.rounded())
                 quantityText = "1"
                 integrityValue = 100
+                integrityText = "100"
             }
         }
         .presentationDetents([.fraction(0.78), .large])
@@ -67,29 +69,41 @@ struct AddToCartSheet: View {
         VStack(alignment: .leading, spacing: 8) {
             requiredLabel("Price")
             HStack {
-                TextField("0", text: $priceText)
-                    .keyboardType(.decimalPad)
-                    .font(.body.monospaced())
+                PadTextField(
+                    text: $priceText,
+                    keyboard: .decimal,
+                    placeholder: "0",
+                    font: .monospacedDigitSystemFont(ofSize: 17, weight: .regular)
+                )
+                .frame(height: 22)
                 Text("USD")
                     .foregroundStyle(.secondary)
             }
             .padding(.horizontal, 12)
             .padding(.vertical, 10)
+            .fixedSize(horizontal: false, vertical: true)
             .background(Color(.secondarySystemBackground))
             .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            .appBorder(cornerRadius: 10)
         }
     }
 
     private var quantityField: some View {
         VStack(alignment: .leading, spacing: 8) {
             requiredLabel("Quantity")
-            TextField("1", text: $quantityText)
-                .keyboardType(.numberPad)
-                .font(.body.monospaced())
-                .padding(.horizontal, 12)
-                .padding(.vertical, 10)
-                .background(Color(.secondarySystemBackground))
-                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            PadTextField(
+                text: $quantityText,
+                keyboard: .number,
+                placeholder: "1",
+                font: .monospacedDigitSystemFont(ofSize: 17, weight: .regular)
+            )
+            .frame(height: 22)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 10)
+            .fixedSize(horizontal: false, vertical: true)
+            .background(Color(.secondarySystemBackground))
+            .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            .appBorder(cornerRadius: 10)
         }
     }
 
@@ -102,23 +116,39 @@ struct AddToCartSheet: View {
                 .fixedSize(horizontal: false, vertical: true)
 
             HStack {
-                TextField("100", value: $integrityValue, format: .number.precision(.fractionLength(0)))
-                    .keyboardType(.numberPad)
-                    .font(.body.monospaced())
-                    .onChange(of: integrityValue) { _, newValue in
-                        integrityValue = min(100, max(0, newValue))
+                PadTextField(
+                    text: $integrityText,
+                    keyboard: .number,
+                    placeholder: "100",
+                    font: .monospacedDigitSystemFont(ofSize: 17, weight: .regular)
+                )
+                .frame(height: 22)
+                .onChange(of: integrityText) { _, newValue in
+                    let trimmed = newValue.filter(\.isNumber)
+                    if trimmed != newValue { integrityText = trimmed }
+                    if let value = Double(trimmed) {
+                        integrityValue = min(100, max(0, value))
                     }
+                }
                 Text("%")
                     .foregroundStyle(.secondary)
             }
             .padding(.horizontal, 12)
             .padding(.vertical, 10)
+            .fixedSize(horizontal: false, vertical: true)
             .background(Color(.secondarySystemBackground))
             .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            .appBorder(cornerRadius: 10)
 
             VStack(spacing: 8) {
                 Slider(value: $integrityValue, in: 0...100, step: 1)
                     .tint(.accentColor)
+                    .onChange(of: integrityValue) { _, newValue in
+                        let clamped = min(100, max(0, newValue))
+                        integrityValue = clamped
+                        let next = String(Int(clamped.rounded()))
+                        if integrityText != next { integrityText = next }
+                    }
 
                 HStack {
                     ForEach([0, 25, 50, 75, 100], id: \.self) { tick in
@@ -161,9 +191,9 @@ struct AddToCartSheet: View {
         .background(Color(.systemGroupedBackground))
     }
 
-    private func requiredLabel(_ title: String) -> some View {
+    private func requiredLabel(_ title: String.LocalizationValue) -> some View {
         HStack(spacing: 2) {
-            Text(title)
+            Text(L(title))
             Text("*")
                 .foregroundStyle(.red)
         }
@@ -190,15 +220,15 @@ struct AddToCartSheet: View {
 
     private func submit() {
         guard let price = parsedPrice else {
-            validationMessage = "Enter a valid price greater than zero."
+            validationMessage = L("Enter a valid price greater than zero.")
             return
         }
         guard let quantity = parsedQuantity else {
-            validationMessage = "Enter a quantity of at least 1."
+            validationMessage = L("Enter a quantity of at least 1.")
             return
         }
         guard integrityValue >= 0, integrityValue <= 100 else {
-            validationMessage = "Integrity must be between 0 and 100."
+            validationMessage = L("Integrity must be between 0 and 100.")
             return
         }
 

@@ -1,0 +1,96 @@
+{
+  "source": "/Users/qf/Documents/catxapp/catxapp/Views/ClientEditSheet.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Address",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "City",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "Phone",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Email",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tax ID / EIN (optional)",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "State",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "ZIP",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "New Client",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Edit Client",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 87
+        }
+      }
+    ]
+  },
+  "version": 1
+}

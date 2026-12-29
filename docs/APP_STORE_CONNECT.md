@@ -56,10 +56,10 @@ Create **four** auto-renewable subscriptions in the same group:
 
 | Product ID | Price | Duration | Display name (suggested) | Tier |
 |------------|-------|----------|--------------------------|------|
-| `quantumficial.catxapp.monthly` | $7.99 | 1 month | CatXapp Essential Monthly | Essential |
-| `quantumficial.catxapp.annual` | $69.99 | 1 year | CatXapp Essential Annual | Essential |
-| `quantumficial.catxapp.pro.monthly` | $13.99 | 1 month | CatXapp Pro Monthly | Pro |
-| `quantumficial.catxapp.pro.annual` | $119.99 | 1 year | CatXapp Pro Annual | Pro |
+| `quantumficial.catxapp.essential.monthly` | $9.99 | 1 month | CatXapp Essential Monthly | Essential |
+| `quantumficial.catxapp.essential.annual` | $79.99 | 1 year | CatXapp Essential Annual | Essential |
+| `quantumficial.catxapp.pro.monthly` | $17.99 | 1 month | CatXapp Pro Monthly | Pro |
+| `quantumficial.catxapp.pro.annual` | $149.99 | 1 year | CatXapp Pro Annual | Pro |
 
 **Essential** — unlimited code lookup and live PGM-adjusted prices.
 
@@ -76,18 +76,21 @@ Product IDs are defined in [`catxapp/Services/SubscriptionManager.swift`](../cat
 
 ## 6. Free trial (StoreKit introductory offer)
 
-CatXapp uses a **14-day free trial** via Apple’s **introductory subscription offer** on **Pro monthly only**. Users start the trial through the App Store; Apple enforces one trial per Apple ID per subscription group (survives reinstall).
+CatXapp uses a **7-day free trial** via Apple’s **introductory subscription offer** on **Pro monthly only**. Users start the trial through the App Store; Apple enforces one trial per Apple ID per subscription group (survives reinstall).
 
-**App Store Connect setup (Pro monthly product):**
-1. Open **CatXapp Pro Monthly** → **Subscription Prices**
-2. Add **Introductory Offer** → **Free** → **2 weeks** (14 days)
-3. Submit with your app for review
+**Do this in App Store Connect (source of truth — prices stay unchanged):**
+1. Open **Monetization → Subscriptions → CatXapp Premium → CatXapp Pro Monthly**
+2. Edit the **Introductory Offer**: change duration from **3 days** to **1 week** (Free). If replacing an existing offer, follow Apple’s rules for editing intro offers (new subscribers get the new duration).
+3. Confirm Essential monthly/annual and Pro annual still have **no** introductory offer.
+4. Confirm prices remain **Essential $9.99/mo · $79.99/yr** and **Pro $17.99/mo · $149.99/yr**.
+5. Update App Store **Promotional Text** and **Description** so trial mentions say **7 days** / **7-day** (paste from [`APP_STORE_SUBMISSION.md`](APP_STORE_SUBMISSION.md)).
+6. Submit subscription metadata / app version as required so the listing matches.
 
 Essential plans and Pro annual have no introductory offer (standard subscribe price).
 
 **Review notes (paste when submitting):**
 
-> CatXapp offers Essential ($7.99/mo) for code lookup and Pro ($13.99/mo) for cart and margin tools. A 14-day free trial is available on Pro monthly via StoreKit introductory offer. Users subscribe through the App Store. Sandbox testers can subscribe with a sandbox Apple ID. To test without subscribing in debug builds: Settings → Debug → Access.
+> CatXapp offers a free tier (5 code lookups per week, stored locally), Essential ($9.99/mo) for unlimited lookup, and Pro ($17.99/mo) for cart and margin tools. A 7-day free trial is available on Pro monthly via StoreKit introductory offer. Users subscribe through the App Store. Sandbox testers can subscribe with a sandbox Apple ID. To test without subscribing in debug builds: Settings → Debug → Access.
 
 ## 7. Simulator testing (no Connect required)
 
@@ -104,14 +107,17 @@ In Debug builds: **Settings → Debug → Access** and **Tier**
 
 - **Free Trial** — lookup or Pro access with countdown (depends on Tier)
 - **Subscribed** — active plan, no paywall for included features
-- **Subscription Required** — paywall on search; cart requires Pro
+- **Subscription Required** — free quota exhausted / paywall on lookup; cart requires Pro
+- Free tier uses 5 local lookups per calendar week (see Debug → Free lookups)
 
 ## 9. Before TestFlight
 
 - [ ] Paid Applications agreement active
 - [ ] Banking and tax complete
 - [ ] All four subscription products created in Connect
-- [ ] Pro monthly has 14-day free introductory offer
+- [ ] Pro monthly has **7-day** free introductory offer (not 14-day)
+- [ ] Listing promo text + description say **7-day** Pro trial
+- [ ] Prices unchanged: Essential $9.99/$79.99, Pro $17.99/$149.99
 - [ ] Privacy policy live at `https://catxapp.com/privacy.html`
 - [ ] Sandbox purchase tested on device (see [`SANDBOX_TESTING.md`](SANDBOX_TESTING.md))
 

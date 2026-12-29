@@ -1,61 +1,90 @@
 {
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
   "identifier" : "A1B2C3D4",
   "nonRenewingSubscriptions" : [
 
   ],
   "products" : [
-
+    {
+      "displayPrice" : "299.99",
+      "familyShareable" : false,
+      "internalID" : "6738291007",
+      "localizations" : [
+        {
+          "description" : "Pro stays unlocked with one payment.",
+          "displayName" : "CatXapp Pro Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "quantumficial.catxapp.pro.lifetime",
+      "referenceName" : "Pro Lifetime",
+      "type" : "NonConsumable"
+    }
   ],
   "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_compatibilityTimeRate" : {
+      "3" : 6
+    },
+    "_disableDialogs" : false,
     "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "USA",
     "_storeKitErrors" : [
       {
-        "current" : null,
         "enabled" : false,
         "name" : "Load Products"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "Purchase"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "Verification"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "App Store Sync"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "Subscription Status"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "App Transaction"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "Manage Subscriptions Sheet"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "Refund Request Sheet"
       },
       {
-        "current" : null,
         "enabled" : false,
         "name" : "Offer Code Redeem Sheet"
       }
-    ]
+    ],
+    "_timeRate" : 0
   },
+  "subscriptionBundleGroups" : [
+
+  ],
   "subscriptionGroups" : [
     {
       "id" : "21482901",
@@ -65,59 +94,213 @@
       "name" : "CatXapp Premium",
       "subscriptions" : [
         {
-          "adoptingMetadata" : {
-            "applicationUsername" : ""
-          },
-          "displayPrice" : "7.99",
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "9.99",
+              "displayPrice" : "9.99",
+              "internalID" : "DA8A34F6",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "9.99",
           "familyShareable" : false,
           "groupNumber" : 1,
           "internalID" : "6738291001",
-          "introductoryOffer" : {
-            "internalID" : "6738291003",
-            "numberOfPeriods" : 1,
-            "paymentMode" : "free",
-            "subscriptionPeriod" : "P2W"
-          },
+          "introductoryOffers" : [
+
+          ],
           "localizations" : [
             {
-              "description" : "Full access to CatXapp with live PGM pricing.",
-              "displayName" : "CatXapp Monthly",
+              "description" : "Unlimited ACC code lookup with live PGM-adjusted prices.",
+              "displayName" : "CatXapp Essential Monthly",
               "locale" : "en_US"
             }
           ],
-          "productID" : "quantumficial.catxapp.monthly",
+          "productID" : "quantumficial.catxapp.essential.monthly",
           "recurringSubscriptionPeriod" : "P1M",
-          "referenceName" : "Monthly",
+          "referenceName" : "Essential Monthly",
           "subscriptionGroupID" : "21482901",
-          "type" : "RecurringSubscription"
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "displayPrice" : "4.99",
+              "internalID" : "6738291011",
+              "isEligible" : true,
+              "numberOfPeriods" : 3,
+              "offerID" : "essential_monthly_winback_499_3m",
+              "paymentMode" : "payAsYouGo",
+              "referenceName" : "Essential monthly win-back",
+              "subscriptionPeriod" : "P1M"
+            }
+          ]
         },
         {
-          "adoptingMetadata" : {
-            "applicationUsername" : ""
-          },
-          "displayPrice" : "69.99",
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "79.99",
+              "displayPrice" : "79.99",
+              "internalID" : "601D7489",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "79.99",
           "familyShareable" : false,
           "groupNumber" : 1,
           "internalID" : "6738291002",
-          "introductoryOffer" : null,
+          "introductoryOffers" : [
+
+          ],
           "localizations" : [
             {
-              "description" : "Full access to CatXapp for one year.",
-              "displayName" : "CatXapp Annual",
+              "description" : "Unlimited ACC code lookup with live PGM-adjusted prices for one year.",
+              "displayName" : "CatXapp Essential Annual",
               "locale" : "en_US"
             }
           ],
-          "productID" : "quantumficial.catxapp.annual",
+          "productID" : "quantumficial.catxapp.essential.annual",
           "recurringSubscriptionPeriod" : "P1Y",
-          "referenceName" : "Annual",
+          "referenceName" : "Essential Annual",
           "subscriptionGroupID" : "21482901",
-          "type" : "RecurringSubscription"
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "17.99",
+              "displayPrice" : "17.99",
+              "internalID" : "722353B7",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "17.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6738291004",
+          "introductoryOffer" : {
+            "billingPlanType" : "BILLED_UPFRONT",
+            "internalID" : "6738291003",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "introductoryOffers" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "internalID" : "6738291003",
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "subscriptionPeriod" : "P3D"
+            }
+          ],
+          "localizations" : [
+            {
+              "description" : "Full yard workflow: cart, margin, saved carts, and PDF export.",
+              "displayName" : "CatXapp Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "quantumficial.catxapp.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "21482901",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "displayPrice" : "8.99",
+              "internalID" : "6738291012",
+              "isEligible" : true,
+              "numberOfPeriods" : 3,
+              "offerID" : "pro_monthly_winback_899_3m",
+              "paymentMode" : "payAsYouGo",
+              "referenceName" : "Pro monthly win-back",
+              "subscriptionPeriod" : "P1M"
+            },
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "displayPrice" : "9.99",
+              "internalID" : "6738291013",
+              "isEligible" : true,
+              "numberOfPeriods" : 1,
+              "offerID" : "pro.monthly.winback.999.1m",
+              "paymentMode" : "payAsYouGo",
+              "referenceName" : "Pro monthly win-back 1 month",
+              "subscriptionPeriod" : "P1M"
+            }
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "149.99",
+              "displayPrice" : "149.99",
+              "internalID" : "E8512BE5",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "149.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6738291005",
+          "introductoryOffers" : [
+
+          ],
+          "localizations" : [
+            {
+              "description" : "Full yard workflow for one year.",
+              "displayName" : "CatXapp Pro Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "quantumficial.catxapp.pro.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Annual",
+          "subscriptionGroupID" : "21482901",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
         }
       ]
     }
   ],
+  "subscriptionSuiteGroups" : [
+
+  ],
   "version" : {
-    "major" : 4,
-    "minor" : 0
+    "major" : 6,
+    "minor" : 3
   }
 }

@@ -4,17 +4,25 @@ struct PGMMarketStripView: View {
     let quote: PGMQuote?
     let isRefreshing: Bool
     let onRefresh: () -> Void
+    let onSelect: (MetalID) -> Void
 
     var body: some View {
         HStack(spacing: 10) {
             marketLabel
 
-            if let quote {
+            if quote != nil {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 6) {
-                        metalPill(symbol: "Pt", price: quote.pt, tint: Color(red: 0.55, green: 0.72, blue: 0.95))
-                        metalPill(symbol: "Pd", price: quote.pd, tint: Color(red: 0.55, green: 0.88, blue: 0.72))
-                        metalPill(symbol: "Rh", price: quote.rh, tint: Color(red: 0.98, green: 0.72, blue: 0.45))
+                        ForEach(MetalID.allCases) { metal in
+                            if let price = price(for: metal) {
+                                Button {
+                                    onSelect(metal)
+                                } label: {
+                                    metalPill(metal: metal, price: price)
+                                }
+                                .buttonStyle(.plain)
+                            }
+                        }
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -51,7 +59,7 @@ struct PGMMarketStripView: View {
         }
         .overlay {
             RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .strokeBorder(Color(.separator).opacity(0.6), lineWidth: 1)
+                .strokeBorder(AppTheme.border, lineWidth: AppTheme.borderWidth)
         }
     }
 
@@ -74,11 +82,19 @@ struct PGMMarketStripView: View {
         .frame(minWidth: 54, alignment: .leading)
     }
 
-    private func metalPill(symbol: String, price: Double, tint: Color) -> some View {
+    private func price(for metal: MetalID) -> Double? {
+        switch metal {
+        case .platinum: quote?.pt
+        case .palladium: quote?.pd
+        case .rhodium: quote?.rh
+        }
+    }
+
+    private func metalPill(metal: MetalID, price: Double) -> some View {
         HStack(spacing: 5) {
-            Text(symbol)
+            Text(metal.symbol)
                 .font(.caption2.weight(.bold))
-                .foregroundStyle(tint)
+                .foregroundStyle(metal.tint)
             Text(formattedMetal(price))
                 .font(.caption.monospacedDigit().weight(.medium))
                 .foregroundStyle(.primary)
@@ -87,12 +103,17 @@ struct PGMMarketStripView: View {
         }
         .padding(.horizontal, 8)
         .padding(.vertical, 5)
-        .background(tint.opacity(0.12))
+        .background(metal.tint.opacity(0.22))
         .clipShape(Capsule())
+        .overlay {
+            Capsule()
+                .strokeBorder(AppTheme.border, lineWidth: AppTheme.borderWidth)
+        }
+        .accessibilityLabel("\(metal.name) \(formattedMetal(price))")
     }
 
     private func formattedMetal(_ value: Double) -> String {
-        value.formatted(.currency(code: "USD").precision(.fractionLength(0)))
+        value.formatted(.currency(code: "USD").precision(.fractionLength(0)).locale(AppLanguage.selection.locale))
     }
 }
 
@@ -100,7 +121,8 @@ struct PGMMarketStripView: View {
     PGMMarketStripView(
         quote: PGMQuote(pt: 1700, pd: 1300, rh: 8700, updatedAt: Date()),
         isRefreshing: false,
-        onRefresh: {}
+        onRefresh: {},
+        onSelect: { _ in }
     )
     .padding()
     .background(Color(.systemGroupedBackground))

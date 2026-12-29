@@ -1,0 +1,23 @@
+{
+  "/Users/qf/Documents/catxapp/catxapp/Views/AddToCartSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AddToCartSheet.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/AdjustCartTotalSheet.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AdjustCartTotalSheet.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Views/CartView.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/CartView.swiftdeps"
+  }
+}

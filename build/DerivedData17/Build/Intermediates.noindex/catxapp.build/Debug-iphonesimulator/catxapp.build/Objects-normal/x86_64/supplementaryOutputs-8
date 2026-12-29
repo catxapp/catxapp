@@ -1,0 +1,30 @@
+{
+  "/Users/qf/Documents/catxapp/catxapp/Services/SavedCartsStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SavedCartsStore.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/SettingsStore.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SettingsStore.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Services/SubscriptionManager.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/SubscriptionManager.swiftdeps"
+  },
+  "/Users/qf/Documents/catxapp/catxapp/Support/AppLinks.swift" : {
+    "const-values" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.swiftconstvalues",
+    "dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.d",
+    "diagnostics" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.dia",
+    "object" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.o",
+    "swift-dependencies" : "/Users/qf/Documents/catxapp/build/DerivedData17/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/AppLinks.swiftdeps"
+  }
+}

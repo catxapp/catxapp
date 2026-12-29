@@ -1,0 +1,943 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -scheme catxapp -project catxapp.xcodeproj -configuration Debug -destination "generic/platform=iOS Simulator" clean build
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+** CLEAN SUCCEEDED **
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'catxapp' in project 'catxapp' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/qf/Documents/catxapp/catxapp/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 9de5a072af3afc6c630ebc5c9a486829
+Build description path: /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/XCBuildData/9de5a072af3afc6c630ebc5c9a486829.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache
+
+CreateBuildDirectory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    builtin-create-build-directory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products
+
+CreateBuildDirectory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    builtin-create-build-directory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    builtin-create-build-directory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    builtin-create-build-directory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    builtin-create-build-directory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    builtin-create-build-directory /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp-975e4414cb583208ccb19cc62f6eaec8-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/qf/Documents/catxapp/catxapp.xcodeproj
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp-975e4414cb583208ccb19cc62f6eaec8-VFS-iphonesimulator/all-product-headers.yaml
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.hmap (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.hmap
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-non-framework-target-headers.hmap (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibPath-normal-x86_64.txt (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibInstallName-normal-x86_64.txt (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibPath-normal-arm64.txt (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.DependencyStaticMetadataFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.DependencyMetadataFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibInstallName-normal-arm64.txt (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_const_extract_protocols.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftConstValuesFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.LinkFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.LinkFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-OutputFileMap.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_const_extract_protocols.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftConstValuesFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.LinkFileList (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.LinkFileList
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-OutputFileMap.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-OutputFileMap.json
+
+MkDir /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /bin/mkdir -p /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app
+
+WriteAuxiliaryFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/Entitlements-Simulated.plist (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    write-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/Entitlements-Simulated.plist
+
+ProcessProductPackaging "" /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "Z2GFXR8AC3.quantumficial.catxapp";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent.der (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /usr/bin/derq query -f xml -i /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent.der --raw
+
+GenerateAssetSymbols /Users/qf/Documents/catxapp/catxapp/Assets.xcassets (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/qf/Documents/catxapp/catxapp/Assets.xcassets --compile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_dependencies --output-partial-info-plist /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.0 --platform iphonesimulator --bundle-identifier quantumficial.catxapp --generate-swift-asset-symbols /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catalog.json /Users/qf/Documents/catxapp/catxapp/Resources/catalog.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/qf/Documents/catxapp/catxapp/Resources/catalog.json /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app
+
+CpResource /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/pgm_config.json /Users/qf/Documents/catxapp/catxapp/Resources/pgm_config.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/qf/Documents/catxapp/catxapp/Resources/pgm_config.json /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app
+
+MkDir /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/thinned (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /bin/mkdir -p /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/thinned
+
+MkDir /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/unthinned (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /bin/mkdir -p /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/unthinned
+
+Ld /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -install_name @rpath/catxapp.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -install_name @rpath/catxapp.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/__preview.dylib
+
+CompileAssetCatalogVariant thinned /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app /Users/qf/Documents/catxapp/catxapp/Assets.xcassets (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/qf/Documents/catxapp/catxapp/Assets.xcassets --compile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_generated_info.plist_thinned
+/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/thinned/Assets.car
+
+
+CreateUniversalBinary /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/__preview.dylib normal arm64\ x86_64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/__preview.dylib /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/__preview.dylib
+
+LinkAssetCatalog /Users/qf/Documents/catxapp/catxapp/Assets.xcassets (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-linkAssetCatalog --thinned /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/thinned --thinned-dependencies /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_generated_info.plist_unthinned --output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app --plist-output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/AppIcon76x76@2x~ipad.png (in target 'catxapp' from project 'catxapp')
+note: Emplaced /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/AppIcon60x60@2x.png (in target 'catxapp' from project 'catxapp')
+note: Emplaced /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Assets.car (in target 'catxapp' from project 'catxapp')
+
+ProcessInfoPlistFile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Info.plist /Users/qf/Documents/catxapp/Info.plist (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-infoPlistUtility /Users/qf/Documents/catxapp/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/assetcatalog_generated_info.plist -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Info.plist
+
+SwiftDriver catxapp normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name catxapp -Onone @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64 -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources-normal/x86_64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/x86_64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-Swift.h -working-directory /Users/qf/Documents/catxapp -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver catxapp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name catxapp -Onone @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64 -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources-normal/arm64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/arm64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-Swift.h -working-directory /Users/qf/Documents/catxapp -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ CatalyticConverter.swift,\ AppReviewPrompt.swift,\ BullionRatesPriceClient.swift,\ CartStore.swift /Users/qf/Documents/catxapp/catxapp/Models/CatalyticConverter.swift /Users/qf/Documents/catxapp/catxapp/Services/AppReviewPrompt.swift /Users/qf/Documents/catxapp/catxapp/Services/BullionRatesPriceClient.swift /Users/qf/Documents/catxapp/catxapp/Services/CartStore.swift (in target 'catxapp' from project 'catxapp')
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Models/CatalyticConverter.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/AppReviewPrompt.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/BullionRatesPriceClient.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/CartStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 Compiling\ PGMPriceService.swift,\ PriceCalculator.swift,\ RecentSearchStore.swift,\ SavedCartPDFExporter.swift /Users/qf/Documents/catxapp/catxapp/Services/PGMPriceService.swift /Users/qf/Documents/catxapp/catxapp/Services/PriceCalculator.swift /Users/qf/Documents/catxapp/catxapp/Services/RecentSearchStore.swift /Users/qf/Documents/catxapp/catxapp/Services/SavedCartPDFExporter.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/PGMPriceService.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/PriceCalculator.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/RecentSearchStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/SavedCartPDFExporter.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 Compiling\ CatalogSearchIndex.swift,\ CatalogStore.swift,\ KitcoPriceClient.swift,\ PGMHTMLFetcher.swift /Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift /Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift /Users/qf/Documents/catxapp/catxapp/Services/KitcoPriceClient.swift /Users/qf/Documents/catxapp/catxapp/Services/PGMHTMLFetcher.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:51:65: warning: main actor-isolated static property 'submitted' can not be referenced from a nonisolated context
+    func search(query: String, limit: Int = CatalogSearchLimits.submitted) -> [CatalyticConverter] {
+                                                                ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:5:16: note: static property declared here
+    static let submitted = 100
+               ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:55:70: warning: main actor-isolated static property 'suggestions' can not be referenced from a nonisolated context
+    func searchAsync(query: String, limit: Int = CatalogSearchLimits.suggestions) async -> [CatalyticConverter] {
+                                                                     ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:4:16: note: static property declared here
+    static let suggestions = 25
+               ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:29:42: warning: main actor-isolated conformance of 'CatalogDocument' to 'Decodable' cannot be used in nonisolated context; this is an error in the Swift 6 language mode
+                return try JSONDecoder().decode(CatalogDocument.self, from: data)
+                                         ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:58:19: warning: main actor-isolated instance method 'search(query:limit:)' cannot be called from outside of the actor; this is an error in the Swift 6 language mode
+            index.search(query: query, limit: limit)
+            ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+            await 
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/KitcoPriceClient.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/PGMHTMLFetcher.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 Compiling\ SavedCartsStore.swift,\ SettingsStore.swift,\ SubscriptionManager.swift,\ AppLinks.swift /Users/qf/Documents/catxapp/catxapp/Services/SavedCartsStore.swift /Users/qf/Documents/catxapp/catxapp/Services/SettingsStore.swift /Users/qf/Documents/catxapp/catxapp/Services/SubscriptionManager.swift /Users/qf/Documents/catxapp/catxapp/Support/AppLinks.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/SavedCartsStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/SettingsStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Services/SubscriptionManager.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Support/AppLinks.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 Compiling\ AddToCartSheet.swift,\ AdjustCartTotalSheet.swift,\ CartView.swift /Users/qf/Documents/catxapp/catxapp/Views/AddToCartSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/AdjustCartTotalSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/CartView.swift (in target 'catxapp' from project 'catxapp')
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/AddToCartSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/AdjustCartTotalSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/CartView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ catxapp (in target 'catxapp' from project 'catxapp')
+
+EmitSwiftModule normal arm64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:51:65: warning: main actor-isolated static property 'submitted' can not be referenced from a nonisolated context
+    func search(query: String, limit: Int = CatalogSearchLimits.submitted) -> [CatalyticConverter] {
+                                                                ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:5:16: note: static property declared here
+    static let submitted = 100
+               ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:55:70: warning: main actor-isolated static property 'suggestions' can not be referenced from a nonisolated context
+    func searchAsync(query: String, limit: Int = CatalogSearchLimits.suggestions) async -> [CatalyticConverter] {
+                                                                     ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:4:16: note: static property declared here
+    static let suggestions = 25
+               ^
+
+SwiftCompile normal arm64 Compiling\ AppModel.swift,\ catxappApp.swift,\ GeneratedAssetSymbols.swift /Users/qf/Documents/catxapp/catxapp/AppModel.swift /Users/qf/Documents/catxapp/catxapp/catxappApp.swift /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/AppModel.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/catxappApp.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 Compiling\ SavedCartPreviewSheet.swift,\ SavedCartsView.swift,\ SettingsView.swift /Users/qf/Documents/catxapp/catxapp/Views/SavedCartPreviewSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/SavedCartsView.swift /Users/qf/Documents/catxapp/catxapp/Views/SettingsView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/SavedCartPreviewSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/SavedCartsView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/SettingsView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 Compiling\ CatXappWordmark.swift,\ HighlightedSearchText.swift,\ HomeView.swift /Users/qf/Documents/catxapp/catxapp/Views/CatXappWordmark.swift /Users/qf/Documents/catxapp/catxapp/Views/HighlightedSearchText.swift /Users/qf/Documents/catxapp/catxapp/Views/HomeView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/CatXappWordmark.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/HighlightedSearchText.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/HomeView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 Compiling\ LaunchSplashView.swift,\ MainTabView.swift,\ PaywallView.swift /Users/qf/Documents/catxapp/catxapp/Views/LaunchSplashView.swift /Users/qf/Documents/catxapp/catxapp/Views/MainTabView.swift /Users/qf/Documents/catxapp/catxapp/Views/PaywallView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/LaunchSplashView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/MainTabView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/PaywallView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ptrcheck-DM3YI4FWVW7YWPP5LNJDZX2FF.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling CatalogSearchIndex.swift, CatalogStore.swift, KitcoPriceClient.swift, PGMHTMLFetcher.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_AvailabilityInternal-BFH0EOU5WK33OD960CRG3NEYV.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppModel.swift, catxappApp.swift, GeneratedAssetSymbols.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_StoreKit_SwiftUI-8Q2EHS04ON2VAQI7ZY4ZTYMM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdarg-TC23B1Q6R0EIPX4TGBY5JAPI.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling SavedCartsStore.swift, SettingsStore.swift, SubscriptionManager.swift, AppLinks.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/DeveloperToolsSupport-44H5RF85PZP9I74IBOEESSWMT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ptrauth-8QGXMGY1GWCYTFOPTDICYCSLW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation1-6V6EGSADPGBME8OIRL1B7OUEO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_SwiftConcurrencyShims-4IC4FY1I45BVDKKNPVBBYX2GS.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling PGMPriceService.swift, PriceCalculator.swift, RecentSearchStore.swift, SavedCartPDFExporter.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftShims-BKH3JN8JLRG6CWD9P8HA8OQ08.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_float-A4P3OZ8FOC1IS9MGTEVSQGM0X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stddef-961OO9CFTND1YW9B13MFKKICG.pcm
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for catxapp (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdbool-5V3WUV9CFSYG7JIY1LK84NG7T.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling CatalyticConverter.swift, AppReviewPrompt.swift, BullionRatesPriceClient.swift, CartStore.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriver\ Compilation\ Requirements catxapp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name catxapp -Onone @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64 -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources-normal/arm64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/arm64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-Swift.h -working-directory /Users/qf/Documents/catxapp -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ PGMMarketStripView.swift,\ PricingSettingsView.swift,\ SaveCartSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/PGMMarketStripView.swift /Users/qf/Documents/catxapp/catxapp/Views/PricingSettingsView.swift /Users/qf/Documents/catxapp/catxapp/Views/SaveCartSheet.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/PGMMarketStripView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/PricingSettingsView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal arm64 /Users/qf/Documents/catxapp/catxapp/Views/SaveCartSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftmodule (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftmodule /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftdoc (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftdoc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.abi.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.abi.json /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftsourceinfo (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftsourceinfo /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ExtensionFoundation-64IXEKZQWWXIVRKSRCBZUFF7F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_limits-32YP0CR8FWQX5N4XRB343J7M7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation2-BVNY6OR0H1TQ0GP9VQKS3AY7X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_tgmath-5KC3DE42PS6637PMFKDUDJ9JO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/sys_types-8WNOOICVH8QO0FL7MHC153VRN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdint-7M2RT1CLFSK5U23G27TS542UA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation3-CN1PVC9FQKQEZDZ7T2E48EJCW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdatomic-AUEBY8AVRBOWC7FQMVMKAB6T3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_intrinsics-9IF8YG8THHVR4I6KUVJD3FU8E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_inttypes-9KFHF9CITAXIS8VLZCX4LTBWX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Darwin-8F7YSY6C1VOXUYBMOZXJ8ZMA7.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling SavedCartPreviewSheet.swift, SavedCartsView.swift, SettingsView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/simd-28FXARELBEJS6S3LS1HHDWUAR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ObjectiveC-5HUII2URJYV9OYYN3Q5939OA0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/MachO-QGF85Q3RAKZFLXJ747PVTLJJ.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling LaunchSplashView.swift, MainTabView.swift, PaywallView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriverJobDiscovery normal arm64 Compiling CatXappWordmark.swift, HighlightedSearchText.swift, HomeView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os_object-YLAI77L8I539XMMHFL4UGU44.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os_workgroup-70NM1PRM03ARV5MBB9T3SWJ2W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Dispatch-2X9TNWAMQSFO4X0RI80DAB347.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/XPC-6LOILSLNG6OP3RRH7FOCPL8YI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/dnssd-5ZTIH3DQ64BH7ZOT4HVJT88I4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreFoundation-2ZGAPZF07HD6LISZOOE86MZBB.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling PGMMarketStripView.swift, PricingSettingsView.swift, SaveCartSheet.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os-6143IHMDX3OCS12FWFWTOG1W3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Spatial-4J73CEC2WRQ4T4IAMV48KS5UH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Security-DROPD23WN9IBJY3RZ2JY7CU0F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CFNetwork-BRJ2U617O2YCCA1D23W3ED25P.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreGraphics-4JPYTNERLH9R515BZWUHTI51J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Foundation-AHZ4B1MAFYDHCTAF4A2WPDKJY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ImageIO-5NFBLVJLJYXAP74POFGCB56YA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreText-EYGFXKW57VLN6MFWDGR60U37W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/OSLog-E6W0WCWYQTVORXQYUC28BMYTT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/BackgroundAssets-CGN83JCOEO29BGJTHP2LRAPA9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Accessibility-6Y5LJURAL2PI230BM7W9GHKMC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreTransferable-BMACCIYTKZAXQCT7T6S3NR4FY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreData-6GOZILRWVRFY7KQB9JIFYQJEZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/IOSurface-37U7GYPTE7VJXNHZEWH45XUG4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/DataDetection-8A948QDRBDPUK6DOU4QVLMFCP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UniformTypeIdentifiers-1C2ENA8NRCFGYLBDX0I6X9GI9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Network-6NX40K8HAWUIHEJIWLB65SLTT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/LocalAuthentication-B2VZXHLIEP4ZXCM0V1MQHVUBG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Symbols-987LXV467KJJIWGXMW8BIEBVA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/FileProvider-3EMRLA46KYW50L496XJ647L76.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/OpenGLES-7U7SEKD2D69L5IK8LBYQJFRXF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UserNotifications-B6X6SAWK7IF6RCWJQP0ZJRAOW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UIUtilities-2KE72LC1YE1CUZ6MS3MZGCOD2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Metal-2SRUTILUQAZZRT0CIFBQBEXS6.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling AddToCartSheet.swift, AdjustCartTotalSheet.swift, CartView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriver\ Compilation catxapp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name catxapp -Onone @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64 -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources-normal/arm64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/arm64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-Swift.h -working-directory /Users/qf/Documents/catxapp -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreVideo-7KMF3TPPBZM8FGJA3MWD7JZ9C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreImage-A6WAS6LFQDXCCBC2X0N04IOWU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/QuartzCore-1JN0E654IKG6I0RT6KW26VOF6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftUICore-D006OPVZ0YOX0891PJBM5J38L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UIKit-69AM18JPDVX4J00TM2XA1DCC4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftUI-2U4LUMUPZ1TOK6S7PMYVXQJSC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/StoreKit-1GIT9BY3C1R3DKRO5QLIKWATE.pcm
+
+SwiftCompile normal x86_64 Compiling\ AddToCartSheet.swift,\ AdjustCartTotalSheet.swift,\ CartView.swift /Users/qf/Documents/catxapp/catxapp/Views/AddToCartSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/AdjustCartTotalSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/CartView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/AddToCartSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/AdjustCartTotalSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/CartView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ catxapp (in target 'catxapp' from project 'catxapp')
+
+EmitSwiftModule normal x86_64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:51:65: warning: main actor-isolated static property 'submitted' can not be referenced from a nonisolated context
+    func search(query: String, limit: Int = CatalogSearchLimits.submitted) -> [CatalyticConverter] {
+                                                                ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:5:16: note: static property declared here
+    static let submitted = 100
+               ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:55:70: warning: main actor-isolated static property 'suggestions' can not be referenced from a nonisolated context
+    func searchAsync(query: String, limit: Int = CatalogSearchLimits.suggestions) async -> [CatalyticConverter] {
+                                                                     ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:4:16: note: static property declared here
+    static let suggestions = 25
+               ^
+
+SwiftCompile normal x86_64 Compiling\ AppModel.swift,\ catxappApp.swift,\ GeneratedAssetSymbols.swift /Users/qf/Documents/catxapp/catxapp/AppModel.swift /Users/qf/Documents/catxapp/catxapp/catxappApp.swift /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/AppModel.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/catxappApp.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ PGMPriceService.swift,\ PriceCalculator.swift,\ RecentSearchStore.swift,\ SavedCartPDFExporter.swift /Users/qf/Documents/catxapp/catxapp/Services/PGMPriceService.swift /Users/qf/Documents/catxapp/catxapp/Services/PriceCalculator.swift /Users/qf/Documents/catxapp/catxapp/Services/RecentSearchStore.swift /Users/qf/Documents/catxapp/catxapp/Services/SavedCartPDFExporter.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/PGMPriceService.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/PriceCalculator.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/RecentSearchStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/SavedCartPDFExporter.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ CatXappWordmark.swift,\ HighlightedSearchText.swift,\ HomeView.swift /Users/qf/Documents/catxapp/catxapp/Views/CatXappWordmark.swift /Users/qf/Documents/catxapp/catxapp/Views/HighlightedSearchText.swift /Users/qf/Documents/catxapp/catxapp/Views/HomeView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/CatXappWordmark.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/HighlightedSearchText.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/HomeView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ SavedCartPreviewSheet.swift,\ SavedCartsView.swift,\ SettingsView.swift /Users/qf/Documents/catxapp/catxapp/Views/SavedCartPreviewSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/SavedCartsView.swift /Users/qf/Documents/catxapp/catxapp/Views/SettingsView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/SavedCartPreviewSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/SavedCartsView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/SettingsView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ PGMMarketStripView.swift,\ PricingSettingsView.swift,\ SaveCartSheet.swift /Users/qf/Documents/catxapp/catxapp/Views/PGMMarketStripView.swift /Users/qf/Documents/catxapp/catxapp/Views/PricingSettingsView.swift /Users/qf/Documents/catxapp/catxapp/Views/SaveCartSheet.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/PGMMarketStripView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/PricingSettingsView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/SaveCartSheet.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ SavedCartsStore.swift,\ SettingsStore.swift,\ SubscriptionManager.swift,\ AppLinks.swift /Users/qf/Documents/catxapp/catxapp/Services/SavedCartsStore.swift /Users/qf/Documents/catxapp/catxapp/Services/SettingsStore.swift /Users/qf/Documents/catxapp/catxapp/Services/SubscriptionManager.swift /Users/qf/Documents/catxapp/catxapp/Support/AppLinks.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/SavedCartsStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/SettingsStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/SubscriptionManager.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Support/AppLinks.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ CatalyticConverter.swift,\ AppReviewPrompt.swift,\ BullionRatesPriceClient.swift,\ CartStore.swift /Users/qf/Documents/catxapp/catxapp/Models/CatalyticConverter.swift /Users/qf/Documents/catxapp/catxapp/Services/AppReviewPrompt.swift /Users/qf/Documents/catxapp/catxapp/Services/BullionRatesPriceClient.swift /Users/qf/Documents/catxapp/catxapp/Services/CartStore.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Models/CatalyticConverter.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/AppReviewPrompt.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/BullionRatesPriceClient.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/CartStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ LaunchSplashView.swift,\ MainTabView.swift,\ PaywallView.swift /Users/qf/Documents/catxapp/catxapp/Views/LaunchSplashView.swift /Users/qf/Documents/catxapp/catxapp/Views/MainTabView.swift /Users/qf/Documents/catxapp/catxapp/Views/PaywallView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/LaunchSplashView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/MainTabView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Views/PaywallView.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 Compiling\ CatalogSearchIndex.swift,\ CatalogStore.swift,\ KitcoPriceClient.swift,\ PGMHTMLFetcher.swift /Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift /Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift /Users/qf/Documents/catxapp/catxapp/Services/KitcoPriceClient.swift /Users/qf/Documents/catxapp/catxapp/Services/PGMHTMLFetcher.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:51:65: warning: main actor-isolated static property 'submitted' can not be referenced from a nonisolated context
+    func search(query: String, limit: Int = CatalogSearchLimits.submitted) -> [CatalyticConverter] {
+                                                                ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:5:16: note: static property declared here
+    static let submitted = 100
+               ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:55:70: warning: main actor-isolated static property 'suggestions' can not be referenced from a nonisolated context
+    func searchAsync(query: String, limit: Int = CatalogSearchLimits.suggestions) async -> [CatalyticConverter] {
+                                                                     ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogSearchIndex.swift:4:16: note: static property declared here
+    static let suggestions = 25
+               ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:29:42: warning: main actor-isolated conformance of 'CatalogDocument' to 'Decodable' cannot be used in nonisolated context; this is an error in the Swift 6 language mode
+                return try JSONDecoder().decode(CatalogDocument.self, from: data)
+                                         ^
+/Users/qf/Documents/catxapp/catxapp/Services/CatalogStore.swift:58:19: warning: main actor-isolated instance method 'search(query:limit:)' cannot be called from outside of the actor; this is an error in the Swift 6 language mode
+            index.search(query: query, limit: limit)
+            ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+            await 
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/KitcoPriceClient.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftCompile normal x86_64 /Users/qf/Documents/catxapp/catxapp/Services/PGMHTMLFetcher.swift (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for catxapp (in target 'catxapp' from project 'catxapp')
+
+SwiftDriver\ Compilation\ Requirements catxapp normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name catxapp -Onone @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64 -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources-normal/x86_64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/x86_64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-Swift.h -working-directory /Users/qf/Documents/catxapp -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AppModel.swift, catxappApp.swift, GeneratedAssetSymbols.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftMergeGeneratedHeaders /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/catxapp-Swift.h /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-Swift.h /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-Swift.h (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-swiftHeaderTool -arch arm64 /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-Swift.h -arch x86_64 /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-Swift.h -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/catxapp-Swift.h
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftmodule (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftmodule /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftdoc (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftdoc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.abi.json (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.abi.json /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftsourceinfo (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftsourceinfo /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SavedCartsStore.swift, SettingsStore.swift, SubscriptionManager.swift, AppLinks.swift (in target 'catxapp' from project 'catxapp')
+
+Ld /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp.debug.dylib normal arm64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -filelist /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.LinkFileList -install_name @rpath/catxapp.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.swiftmodule @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp.debug.dylib
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PGMPriceService.swift, PriceCalculator.swift, RecentSearchStore.swift, SavedCartPDFExporter.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CatalyticConverter.swift, AppReviewPrompt.swift, BullionRatesPriceClient.swift, CartStore.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PGMMarketStripView.swift, PricingSettingsView.swift, SaveCartSheet.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling LaunchSplashView.swift, MainTabView.swift, PaywallView.swift (in target 'catxapp' from project 'catxapp')
+
+ConstructStubExecutorLinkFileList /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-ExecutorLinkFileList-normal-arm64.txt (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    construct-stub-executor-link-file-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'catxapp' from project 'catxapp')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SavedCartPreviewSheet.swift, SavedCartsView.swift, SettingsView.swift (in target 'catxapp' from project 'catxapp')
+
+Ld /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp normal arm64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent.der /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CatalogSearchIndex.swift, CatalogStore.swift, KitcoPriceClient.swift, PGMHTMLFetcher.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CatXappWordmark.swift, HighlightedSearchText.swift, HomeView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AddToCartSheet.swift, AdjustCartTotalSheet.swift, CartView.swift (in target 'catxapp' from project 'catxapp')
+
+SwiftDriver\ Compilation catxapp normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name catxapp -Onone @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64 -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/qf/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-generated-files.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-own-target-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-project-headers.hmap -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources-normal/x86_64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources/x86_64 -Xcc -I/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-Swift.h -working-directory /Users/qf/Documents/catxapp -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp.debug.dylib normal x86_64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -filelist /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.LinkFileList -install_name @rpath/catxapp.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.swiftmodule @/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp.debug.dylib
+
+CreateUniversalBinary /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp.debug.dylib normal arm64\ x86_64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp.debug.dylib /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp.debug.dylib -output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-ExecutorLinkFileList-normal-x86_64.txt (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    construct-stub-executor-link-file-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'catxapp' from project 'catxapp')
+
+Ld /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp normal x86_64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -F/Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.app-Simulated.xcent.der /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp
+
+CreateUniversalBinary /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp normal arm64\ x86_64 (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/Binary/catxapp /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/Binary/catxapp -output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp
+
+CopySwiftLibs /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp.debug.dylib --scan-folder /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Frameworks --scan-folder /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/PlugIns --scan-folder /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/SystemExtensions --scan-folder /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+ExtractAppIntentsMetadata (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name catxapp --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier quantumficial.catxapp --output /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app --target-triple arm64-apple-ios17.0-simulator --target-triple x86_64-apple-ios17.0-simulator --binary-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp --dependency-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp_dependency_info.dat --dependency-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp_dependency_info.dat --stringsdata-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftFileList --source-file-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftFileList --metadata-file-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.DependencyMetadataFileList --static-metadata-file-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.DependencyStaticMetadataFileList --swift-const-vals-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/arm64/catxapp.SwiftConstValuesFileList --swift-const-vals-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/Objects-normal/x86_64/catxapp.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-07-25 10:12:45.063 appintentsmetadataprocessor[11172:46707705] Starting appintentsmetadataprocessor export
+2026-07-25 10:12:45.065 appintentsmetadataprocessor[11172:46707705] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Info.plist --temp-dir-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/ssu --bundle-id quantumficial.catxapp --product-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app --extracted-metadata-path /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Metadata.appintents --metadata-file-list /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Intermediates.noindex/catxapp.build/Debug-iphonesimulator/catxapp.build/catxapp.DependencyMetadataFileList --source-file /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/Info.plist --archive-ssu-assets
+2026-07-25 10:12:45.077 appintentsnltrainingprocessor[11174:46707712] Parsing options for appintentsnltrainingprocessor
+2026-07-25 10:12:45.077 appintentsnltrainingprocessor[11174:46707712] Starting AppIntents SSU YAML Generation
+2026-07-25 10:12:45.077 appintentsnltrainingprocessor[11174:46707712] No AppShortcuts found - Skipping.
+
+CodeSign /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp.debug.dylib (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/catxapp.debug.dylib
+
+CodeSign /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/__preview.dylib (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app/__preview.dylib
+
+CodeSign /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app
+
+RegisterExecutionPolicyException /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-RegisterExecutionPolicyException /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app
+
+Validate /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    builtin-validationUtility /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app (in target 'catxapp' from project 'catxapp')
+    cd /Users/qf/Documents/catxapp
+    /usr/bin/touch -c /Users/qf/Library/Developer/Xcode/DerivedData/catxapp-eouhlbocjdqwysdzjsfvvzcstbfr/Build/Products/Debug-iphonesimulator/catxapp.app
+
+** BUILD SUCCEEDED **
+

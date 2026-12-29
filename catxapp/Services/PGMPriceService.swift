@@ -9,8 +9,12 @@ final class PGMPriceService {
     private(set) var lastError: String?
     private(set) var quoteSource: String?
 
+    let rhodiumHistory = PriceHistoryStore(fileName: "rhodium-samples.json", minimumSpacing: 15 * 60)
+
     private let cacheKey = "pgm.quote.cache.v2"
     private let sourceKey = "pgm.quote.source"
+    private let automaticRefreshInterval: TimeInterval = 60
+    private var lastSuccessAt: Date?
 
     func loadConfig() {
         guard config == nil else { return }
@@ -30,16 +34,22 @@ final class PGMPriceService {
         }
     }
 
-    func refreshIfNeeded() async {
+    func refresh(force: Bool = false) async {
         loadConfig()
-        guard quote == nil || shouldRefresh else { return }
-        await refresh()
-    }
+        guard !isRefreshing else { return }
+        if !force, let lastSuccessAt, Date().timeIntervalSince(lastSuccessAt) < automaticRefreshInterval {
+            return
+        }
 
-    func refresh() async {
-        loadConfig()
-        isRefreshing = true
-        defer { isRefreshing = false }
+        let showSpinner = force || quote == nil
+        if showSpinner {
+            isRefreshing = true
+        }
+        defer {
+            if showSpinner {
+                isRefreshing = false
+            }
+        }
 
         if let fetched = await KitcoPriceClient.fetchPGMQuote() {
             applyQuote(fetched, source: KitcoPriceClient.sourceName)
@@ -68,7 +78,11 @@ final class PGMPriceService {
     private func applyQuote(_ fetched: PGMQuote, source: String) {
         quote = fetched
         quoteSource = source
+        lastSuccessAt = Date()
         persistCache(fetched)
+        if source == KitcoPriceClient.sourceName {
+            rhodiumHistory.record(price: fetched.rh, at: fetched.updatedAt)
+        }
     }
 
     private func rhodiumFallbackBid() -> Double? {
@@ -97,11 +111,6 @@ final class PGMPriceService {
     func currentIndex() -> Double? {
         guard let quote else { return config?.anchorIndex }
         return index(for: quote)
-    }
-
-    private var shouldRefresh: Bool {
-        guard let quote else { return true }
-        return Date().timeIntervalSince(quote.updatedAt) > 60 * 60 * 6
     }
 
     private func restoreCache() {

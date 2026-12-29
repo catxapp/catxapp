@@ -20,7 +20,7 @@ struct SavedCartPreviewSheet: View {
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 .overlay {
                     RoundedRectangle(cornerRadius: 12, style: .continuous)
-                        .strokeBorder(Color(.separator), lineWidth: 1)
+                        .strokeBorder(AppTheme.border, lineWidth: AppTheme.borderWidth)
                 }
                 .padding()
 
@@ -70,8 +70,9 @@ struct SavedCartPreviewSheet: View {
 
     private func savedCartRow(_ item: CartItem) -> some View {
         HStack(spacing: 8) {
-            Text(item.code)
+            Text(item.displayCode)
                 .font(.subheadline.monospaced())
+                .foregroundStyle(item.isManual ? .secondary : .primary)
                 .frame(minWidth: 90, alignment: .leading)
                 .lineLimit(1)
 
@@ -83,7 +84,7 @@ struct SavedCartPreviewSheet: View {
                 .font(.subheadline)
                 .frame(width: 36, alignment: .trailing)
 
-            Text(item.category)
+            Text(item.displayBrand)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
                 .frame(minWidth: 60, alignment: .leading)

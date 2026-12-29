@@ -10,7 +10,8 @@ You are an expert iOS SwiftUI developer building CatXapp — an affordable catal
 - Target: Scrap yard / recycling users (fast, reliable, clear text).
 
 Product:
-- ~1,508 ACC catalog codes with PGM live pricing formula
-- Monetization: 14-day StoreKit free trial (monthly), then premium subscription ($7.99/mo or $69.99/yr)
-- Premium features: unlimited search, cart, margin %, live PGM pricing, saved carts, PDF export
+- ~10,144 ACC catalog codes with PGM live pricing formula (Kitco-scaled from latest ACC list)
+- Monetization: Free tier 6 code lookups/week for new installs, 10 for people who already had the app; then Essential ($9.99/mo or $79.99/yr) or Pro ($17.99/mo or $149.99/yr) with 3-day StoreKit free trial on Pro monthly only
+- Essential: unlimited search, live PGM pricing
+- Pro features: cart, margin %, saved carts, PDF export, clients, invoices, live Telegram chat
 - Website: https://catxapp.com (privacy + support URLs)

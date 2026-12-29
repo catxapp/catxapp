@@ -7,8 +7,6 @@ struct HighlightedSearchText: View {
 
     var body: some View {
         highlightedText
-            .font(font)
-            .foregroundStyle(.primary)
             .multilineTextAlignment(.leading)
             .fixedSize(horizontal: false, vertical: true)
     }
@@ -16,30 +14,36 @@ struct HighlightedSearchText: View {
     private var highlightedText: Text {
         let trimmedQuery = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmedQuery.isEmpty else {
-            return Text(text)
+            return Text(text).font(font).foregroundStyle(.primary)
+        }
+
+        guard let matchRange = text.range(
+            of: trimmedQuery,
+            options: [.caseInsensitive, .diacriticInsensitive]
+        ) else {
+            return nonMatchText(text)
         }
 
         var composed = Text("")
-        var searchStart = text.startIndex
-
-        while searchStart < text.endIndex {
-            let remaining = text[searchStart...]
-            guard let matchRange = remaining.range(
-                of: trimmedQuery,
-                options: [.caseInsensitive, .diacriticInsensitive]
-            ) else {
-                composed = composed + Text(String(remaining))
-                break
-            }
-
-            if matchRange.lowerBound > searchStart {
-                composed = composed + Text(String(text[searchStart..<matchRange.lowerBound]))
-            }
-
-            composed = composed + Text(String(text[matchRange])).bold()
-            searchStart = matchRange.upperBound
+        if matchRange.lowerBound > text.startIndex {
+            composed = composed + nonMatchText(String(text[..<matchRange.lowerBound]))
         }
-
+        composed = composed + matchText(String(text[matchRange]))
+        if matchRange.upperBound < text.endIndex {
+            composed = composed + nonMatchText(String(text[matchRange.upperBound...]))
+        }
         return composed
+    }
+
+    private func nonMatchText(_ string: String) -> Text {
+        Text(string)
+            .font(font.weight(.regular))
+            .foregroundStyle(.tertiary)
+    }
+
+    private func matchText(_ string: String) -> Text {
+        Text(string)
+            .font(font.weight(.bold))
+            .foregroundStyle(Color.accentColor)
     }
 }

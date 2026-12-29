@@ -41,16 +41,22 @@ struct AdjustCartTotalSheet: View {
                     .font(.subheadline.weight(.medium))
 
                     HStack {
-                        TextField("0", text: $totalText)
-                            .keyboardType(.decimalPad)
-                            .font(.body.monospaced())
+                        PadTextField(
+                            text: $totalText,
+                            keyboard: .decimal,
+                            placeholder: "0",
+                            font: .monospacedDigitSystemFont(ofSize: 17, weight: .regular)
+                        )
+                        .frame(height: 22)
                         Text("USD")
                             .foregroundStyle(.secondary)
                     }
                     .padding(.horizontal, 12)
                     .padding(.vertical, 10)
+                    .fixedSize(horizontal: false, vertical: true)
                     .background(Color(.secondarySystemBackground))
                     .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                    .appBorder(cornerRadius: 10)
                 }
 
                 if let adjustmentPreview {
@@ -83,7 +89,7 @@ struct AdjustCartTotalSheet: View {
                 totalText = formattedEditableTotal(currentTotal)
             }
         }
-        .presentationDetents([.medium])
+        .presentationDetents([.height(280)])
         .presentationDragIndicator(.visible)
     }
 
@@ -93,12 +99,12 @@ struct AdjustCartTotalSheet: View {
 
     private func apply() {
         guard let newTotal = parsedTotal else {
-            validationMessage = "Enter a valid total of zero or more."
+            validationMessage = L("Enter a valid total of zero or more.")
             return
         }
 
         guard app.cart.applyEvenTotalAdjustment(newTotal: newTotal) else {
-            validationMessage = "Could not apply adjustment. Check item quantities and integrity."
+            validationMessage = L("Could not apply adjustment. Check item quantities and integrity.")
             return
         }
 

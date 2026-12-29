@@ -1,0 +1,24 @@
+{
+  "source": "/Users/qf/Documents/catxapp/catxapp/Services/SavedCartPDFExporter.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Preview",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 138
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 142
+        }
+      }
+    ]
+  },
+  "version": 1
+}

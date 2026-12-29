@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import PDFKit
 
 enum SavedCartPDFExporter {
     static func exportURL(for cart: SavedCart) -> URL? {
@@ -43,11 +44,11 @@ enum SavedCartPDFExporter {
             func drawTableHeader(at y: inout CGFloat, pageWidth: CGFloat, margin: CGFloat, font: UIFont) {
                 let columns = columnLayout(pageWidth: pageWidth, margin: margin)
                 let attrs: [NSAttributedString.Key: Any] = [.font: font]
-                "Code".draw(at: CGPoint(x: columns.code, y: y), withAttributes: attrs)
-                "Price".draw(at: CGPoint(x: columns.price, y: y), withAttributes: attrs)
-                "Qty".draw(at: CGPoint(x: columns.qty, y: y), withAttributes: attrs)
-                "Brand".draw(at: CGPoint(x: columns.brand, y: y), withAttributes: attrs)
-                "Total".draw(at: CGPoint(x: columns.lineTotal, y: y), withAttributes: attrs)
+                L("Code").draw(at: CGPoint(x: columns.code, y: y), withAttributes: attrs)
+                L("Price").draw(at: CGPoint(x: columns.price, y: y), withAttributes: attrs)
+                L("Qty").draw(at: CGPoint(x: columns.qty, y: y), withAttributes: attrs)
+                L("Brand").draw(at: CGPoint(x: columns.brand, y: y), withAttributes: attrs)
+                L("Total").draw(at: CGPoint(x: columns.lineTotal, y: y), withAttributes: attrs)
                 y += rowHeight
             }
 
@@ -59,7 +60,7 @@ enum SavedCartPDFExporter {
             )
             y += 28
 
-            let savedLine = "Saved \(formattedDate(cart.savedAt)) · \(cart.items.count) item\(cart.items.count == 1 ? "" : "s")"
+            let savedLine = L("Saved \(formattedDate(cart.savedAt)) · \(cart.items.count) items")
             savedLine.draw(
                 at: CGPoint(x: margin, y: y),
                 withAttributes: [.font: metaFont, .foregroundColor: UIColor.gray]
@@ -73,17 +74,17 @@ enum SavedCartPDFExporter {
                 beginPageIfNeeded(requiredHeight: rowHeight)
                 let columns = columnLayout(pageWidth: pageWidth, margin: margin)
 
-                item.code.draw(at: CGPoint(x: columns.code, y: y), withAttributes: bodyAttrs)
+                item.displayCode.draw(at: CGPoint(x: columns.code, y: y), withAttributes: bodyAttrs)
                 PriceCalculator.formatted(item.effectiveUnitPrice).draw(at: CGPoint(x: columns.price, y: y), withAttributes: bodyAttrs)
                 "\(item.quantity)".draw(at: CGPoint(x: columns.qty, y: y), withAttributes: bodyAttrs)
-                item.category.draw(at: CGPoint(x: columns.brand, y: y), withAttributes: bodyAttrs)
+                item.displayBrand.draw(at: CGPoint(x: columns.brand, y: y), withAttributes: bodyAttrs)
                 PriceCalculator.formatted(item.lineTotal).draw(at: CGPoint(x: columns.lineTotal, y: y), withAttributes: bodyAttrs)
                 y += rowHeight
             }
 
             beginPageIfNeeded(requiredHeight: 36)
             y += 12
-            let totalLabel = "Cart Total: \(PriceCalculator.formatted(cart.total))"
+            let totalLabel = L("Cart Total: \(PriceCalculator.formatted(cart.total))")
             totalLabel.draw(
                 at: CGPoint(x: margin, y: y),
                 withAttributes: [.font: totalFont]
@@ -118,6 +119,50 @@ enum SavedCartPDFExporter {
         let cleaned = name.components(separatedBy: invalid).joined(separator: "_")
         let trimmed = cleaned.trimmingCharacters(in: .whitespacesAndNewlines)
         return trimmed.isEmpty ? "saved_cart" : trimmed
+    }
+}
+
+struct PDFShareItem: Identifiable {
+    let id = UUID()
+    let url: URL
+}
+
+struct PDFPreviewSheet: View {
+    let url: URL
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            InvoicePDFKitView(url: url)
+                .ignoresSafeArea(edges: .bottom)
+                .navigationTitle("Preview")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    ToolbarItem(placement: .confirmationAction) {
+                        Button("Done") { dismiss() }
+                    }
+                }
+        }
+    }
+}
+
+private struct InvoicePDFKitView: UIViewRepresentable {
+    let url: URL
+
+    func makeUIView(context: Context) -> PDFView {
+        let view = PDFView()
+        view.autoScales = true
+        view.displayMode = .singlePageContinuous
+        view.displayDirection = .vertical
+        view.backgroundColor = .systemGroupedBackground
+        view.document = PDFDocument(url: url)
+        return view
+    }
+
+    func updateUIView(_ uiView: PDFView, context: Context) {
+        if uiView.document?.documentURL != url {
+            uiView.document = PDFDocument(url: url)
+        }
     }
 }
 

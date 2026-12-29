@@ -8,10 +8,10 @@ private enum CartSortColumn: String, CaseIterable {
 
     var title: String {
         switch self {
-        case .code: "Code"
-        case .price: "Unit Price USD"
-        case .quantity: "Quantity"
-        case .brand: "Brand"
+        case .code: L("Code")
+        case .price: L("Unit Price USD")
+        case .quantity: L("Quantity")
+        case .brand: L("Brand")
         }
     }
 }
@@ -48,41 +48,64 @@ struct CartView: View {
     @State private var showAdjustTotalSheet = false
     @State private var isRefreshingCartPrices = false
     @State private var cartPriceRefreshMessage: String?
+    @State private var isEditingQuantity = false
+    @State private var showManualAddSheet = false
+    @State private var showSavedCarts = false
+    @State private var editingItem: CartItem?
+    @State private var invoiceDraft: SavedCart?
 
     var body: some View {
         @Bindable var app = app
 
         NavigationStack {
             Group {
-                if !app.subscription.hasFullAccess {
-                    subscriptionRequiredView
-                } else if app.cart.items.isEmpty {
-                    ContentUnavailableView(
-                        "Cart is empty",
-                        systemImage: "cart",
-                        description: Text("Tap the cart icon on a search result to add it here.")
-                    )
+                if !app.subscription.hasProAccess {
+                    proUpgradeView
                 } else {
                     cartContent
                 }
             }
             .navigationTitle("Cart")
             .toolbar {
-                if app.subscription.hasFullAccess {
-                    ToolbarItem(placement: .topBarTrailing) {
-                        NavigationLink {
-                            SavedCartsView()
-                        } label: {
-                            Text("Saved")
-                        }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button("Saved") {
+                        guard app.requireProAccess() else { return }
+                        showSavedCarts = true
                     }
                 }
             }
-            .sheet(isPresented: $app.showSaveCartSheet) {
+            .navigationDestination(isPresented: $showSavedCarts) {
+                SavedCartsView()
+            }
+            .sheet(isPresented: $app.showSaveCartSheet, onDismiss: {
+                app.reviewAfterSavedCartIfNeeded()
+            }) {
                 SaveCartSheet()
             }
             .sheet(isPresented: $showAdjustTotalSheet) {
                 AdjustCartTotalSheet()
+            }
+            .sheet(isPresented: $showManualAddSheet) {
+                ManualAddToCartSheet()
+            }
+            .sheet(item: $editingItem) { item in
+                EditCartItemSheet(item: item)
+            }
+            .sheet(item: $invoiceDraft, onDismiss: {
+                app.invoiceSheetPresented = false
+                app.reviewAfterInvoiceIfNeeded()
+            }) { cart in
+                GenerateInvoiceSheet(
+                    savedCart: cart,
+                    onNeedCompany: {
+                        invoiceDraft = nil
+                        app.openClientsTab()
+                    },
+                    onGenerated: { _ in
+                        invoiceDraft = nil
+                        app.openInvoicesList()
+                    }
+                )
             }
             .alert("Delete entire cart?", isPresented: $showDeleteListConfirm) {
                 Button("Cancel", role: .cancel) {}
@@ -97,14 +120,18 @@ struct CartView: View {
         }
     }
 
-    private var subscriptionRequiredView: some View {
+    private var proUpgradeView: some View {
         ContentUnavailableView {
-            Label("Subscription Required", systemImage: "cart")
+            Label("Pro Feature", systemImage: "cart")
         } description: {
-            Text("Subscribe to manage converters in your cart.")
+            Text(
+                app.subscription.hasLookupAccess
+                    ? L("Upgrade to Pro for client mode, signed invoices, cart, margin, PDF export, and live chat.")
+                    : L("Cart tools are on Pro. Start a 3-day free trial, or choose Essential for unlimited lookups.")
+            )
         } actions: {
-            Button("View Plans") {
-                app.showPaywall = true
+            Button(app.subscription.hasLookupAccess ? L("Upgrade to Pro") : L("Start Pro Trial")) {
+                app.presentPaywall(focus: .pro)
             }
             .buttonStyle(.borderedProminent)
         }
@@ -113,10 +140,18 @@ struct CartView: View {
     private var cartContent: some View {
         VStack(spacing: 0) {
             VStack(spacing: 12) {
+                if let trialMessage = app.subscription.trialEndingMessage {
+                    TrialEndingBanner(message: trialMessage)
+                }
                 totalBadge
                 searchBar
-                cartTable
-                paginationBar
+                manualAddRow
+                if app.cart.items.isEmpty {
+                    emptyCartHint
+                } else {
+                    cartTable
+                    paginationBar
+                }
             }
             .padding(.horizontal)
             .padding(.top, 8)
@@ -138,22 +173,33 @@ struct CartView: View {
     private var totalBadge: some View {
         HStack {
             Spacer()
-            Button {
-                showAdjustTotalSheet = true
-            } label: {
-                HStack(spacing: 6) {
-                    Text(PriceCalculator.formatted(cartTotal) + " USD")
-                    Image(systemName: "pencil")
-                        .font(.caption.weight(.semibold))
+            VStack(alignment: .trailing, spacing: 8) {
+                if isEditingQuantity {
+                    Button("Done") {
+                        KeyboardDismiss.resign()
+                    }
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Color.accentColor)
                 }
-                .font(.subheadline.weight(.semibold))
-                .foregroundStyle(Color(.systemBackground))
-                .padding(.horizontal, 14)
-                .padding(.vertical, 8)
-                .background(Color(.label))
-                .clipShape(Capsule())
+
+                Button {
+                    showAdjustTotalSheet = true
+                } label: {
+                    HStack(spacing: 6) {
+                        Text(PriceCalculator.formatted(cartTotal) + " USD")
+                        Image(systemName: "pencil")
+                            .font(.caption.weight(.semibold))
+                    }
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Color(.systemBackground))
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 8)
+                    .background(Color(.label))
+                    .clipShape(Capsule())
+                }
+                .buttonStyle(.plain)
+                .disabled(app.cart.items.isEmpty)
             }
-            .buttonStyle(.plain)
         }
     }
 
@@ -172,7 +218,7 @@ struct CartView: View {
             .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
             .overlay {
                 RoundedRectangle(cornerRadius: 10, style: .continuous)
-                    .strokeBorder(Color(.separator), lineWidth: 1)
+                    .strokeBorder(AppTheme.border, lineWidth: AppTheme.borderWidth)
             }
 
             Button {
@@ -185,13 +231,49 @@ struct CartView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                     .overlay {
                         RoundedRectangle(cornerRadius: 10, style: .continuous)
-                            .strokeBorder(Color(.separator), lineWidth: 1)
+                            .strokeBorder(AppTheme.border, lineWidth: AppTheme.borderWidth)
                     }
             }
             .buttonStyle(.plain)
             .disabled(selectedIDs.isEmpty)
             .foregroundStyle(selectedIDs.isEmpty ? .secondary : .primary)
         }
+    }
+
+    private var manualAddRow: some View {
+        Button {
+            showManualAddSheet = true
+        } label: {
+            HStack(spacing: 10) {
+                Image(systemName: "plus")
+                    .font(.body.weight(.semibold))
+                    .frame(width: 44, height: 44)
+                    .background(Color(.systemBackground))
+                    .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                    .overlay {
+                        RoundedRectangle(cornerRadius: 10, style: .continuous)
+                            .strokeBorder(AppTheme.border, lineWidth: AppTheme.borderWidth)
+                    }
+
+                Text("Can't find the code? Add manually")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
+
+                Spacer(minLength: 0)
+            }
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("Add converter manually")
+    }
+
+    private var emptyCartHint: some View {
+        ContentUnavailableView(
+            "Cart is empty",
+            systemImage: "cart",
+            description: Text("Search a code, or tap + to add a converter that doesn't have one.")
+        )
+        .frame(maxHeight: .infinity)
     }
 
     private var cartTable: some View {
@@ -205,9 +287,11 @@ struct CartView: View {
                                 item: item,
                                 isSelected: selectedIDs.contains(item.id),
                                 onToggleSelected: { toggleSelection(item.id) },
+                                onEdit: { editingItem = item },
                                 onQuantityChange: { newQty in
                                     app.cart.updateQuantity(for: item, quantity: newQty)
-                                }
+                                },
+                                onEditingQuantity: { isEditingQuantity = $0 }
                             )
                             if item.id != pagedItems.last?.id {
                                 Divider()
@@ -223,7 +307,7 @@ struct CartView: View {
         .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
         .overlay {
             RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .strokeBorder(Color(.separator), lineWidth: 1)
+                .strokeBorder(AppTheme.border, lineWidth: AppTheme.borderWidth)
         }
     }
 
@@ -276,7 +360,7 @@ struct CartView: View {
 
     private var cartColumnDivider: some View {
         Rectangle()
-            .fill(Color(.separator))
+            .fill(AppTheme.border)
             .frame(width: 1, height: 20)
     }
 
@@ -334,7 +418,7 @@ struct CartView: View {
                     let updated = await app.refreshCartWithLiveMarketPrices()
                     isRefreshingCartPrices = false
                     if updated == 0 {
-                        cartPriceRefreshMessage = "No items could be updated."
+                        cartPriceRefreshMessage = L("No items could be updated.")
                     }
                 }
             } label: {
@@ -358,7 +442,29 @@ struct CartView: View {
                 }
             }
             .buttonStyle(.plain)
-            .disabled(isRefreshingCartPrices)
+            .disabled(isRefreshingCartPrices || app.cart.items.isEmpty)
+
+            Button {
+                guard app.requireProAccess() else { return }
+                app.invoiceSheetPresented = true
+                invoiceDraft = SavedCart(name: L("Cart"), items: app.cart.items)
+            } label: {
+                HStack(spacing: 6) {
+                    Image(systemName: "doc.text")
+                    Text("Invoice")
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 14)
+                .background(Color(.systemBackground))
+                .foregroundStyle(Color.accentColor)
+                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 10, style: .continuous)
+                        .strokeBorder(Color.accentColor, lineWidth: 1)
+                }
+            }
+            .buttonStyle(.plain)
+            .disabled(app.cart.items.isEmpty)
 
             if let cartPriceRefreshMessage {
                 Text(cartPriceRefreshMessage)
@@ -380,6 +486,7 @@ struct CartView: View {
                     RoundedRectangle(cornerRadius: 10, style: .continuous)
                         .strokeBorder(.orange, lineWidth: 1)
                 }
+                .disabled(app.cart.items.isEmpty)
 
                 Button {
                     app.showSaveCartSheet = true
@@ -394,6 +501,7 @@ struct CartView: View {
                     .foregroundStyle(.white)
                     .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                 }
+                .disabled(app.cart.items.isEmpty)
             }
         }
         .padding()
@@ -447,10 +555,10 @@ struct CartView: View {
 
     private var pageRangeLabel: String {
         let total = filteredItems.count
-        guard total > 0 else { return "0 items" }
+        guard total > 0 else { return L("0 items") }
         let start = currentPage * pageSize + 1
         let end = min((currentPage + 1) * pageSize, total)
-        return "\(start) to \(end) of \(total) items"
+        return L("\(start) to \(end) of \(total) items")
     }
 
     private func columnWidth(for column: CartSortColumn) -> CGFloat {
@@ -504,7 +612,9 @@ private struct CartTableRow: View {
     let item: CartItem
     let isSelected: Bool
     let onToggleSelected: () -> Void
+    let onEdit: () -> Void
     let onQuantityChange: (Int) -> Void
+    let onEditingQuantity: (Bool) -> Void
 
     @State private var quantityText: String = ""
 
@@ -517,50 +627,66 @@ private struct CartTableRow: View {
             }
             .buttonStyle(.plain)
 
-            Text(item.code)
-                .font(.subheadline.monospaced())
-                .frame(width: CartTableLayout.codeWidth, alignment: .leading)
-                .lineLimit(1)
-
-            VStack(alignment: .trailing, spacing: 2) {
-                Text(PriceCalculator.formattedCartUnitPrice(item.effectiveUnitPrice))
-                    .font(.subheadline)
-                if item.integrityPercent < 100 {
-                    Text("\(Int(item.integrityPercent.rounded()))% integrity")
-                        .font(.caption2)
-                        .foregroundStyle(.secondary)
-                }
+            Button(action: onEdit) {
+                Text(item.displayCode)
+                    .font(.subheadline.monospaced())
+                    .foregroundStyle(item.isManual ? .secondary : .primary)
+                    .frame(width: CartTableLayout.codeWidth, alignment: .leading)
+                    .lineLimit(1)
             }
-            .frame(width: CartTableLayout.priceWidth, alignment: .trailing)
+            .buttonStyle(.plain)
 
-            TextField("1", text: $quantityText)
-                .keyboardType(.numberPad)
-                .multilineTextAlignment(.trailing)
-                .font(.subheadline.monospaced())
-                .frame(width: CartTableLayout.quantityWidth)
-                .onAppear {
-                    quantityText = "\(item.quantity)"
-                }
-                .onChange(of: item.quantity) { _, newValue in
-                    quantityText = "\(newValue)"
-                }
-                .onChange(of: quantityText) { _, newValue in
-                    let trimmed = newValue.filter(\.isNumber)
-                    if trimmed != newValue { quantityText = trimmed }
-                    if let qty = Int(trimmed), qty >= 1 {
-                        onQuantityChange(qty)
+            Button(action: onEdit) {
+                VStack(alignment: .trailing, spacing: 2) {
+                    Text(PriceCalculator.formattedCartUnitPrice(item.effectiveUnitPrice))
+                        .font(.subheadline)
+                        .foregroundStyle(.primary)
+                    if item.integrityPercent < 100 {
+                        Text("\(Int(item.integrityPercent.rounded()))% integrity")
+                            .font(.caption2)
+                            .foregroundStyle(.secondary)
                     }
                 }
+                .frame(width: CartTableLayout.priceWidth, alignment: .trailing)
+            }
+            .buttonStyle(.plain)
+
+            PadTextField(
+                text: $quantityText,
+                keyboard: .number,
+                placeholder: "1",
+                textAlignment: .right,
+                font: .monospacedDigitSystemFont(ofSize: 15, weight: .regular),
+                showsDoneAccessory: false,
+                onEditingChanged: onEditingQuantity
+            )
+            .frame(width: CartTableLayout.quantityWidth, height: 28)
+            .onAppear {
+                quantityText = "\(item.quantity)"
+            }
+            .onChange(of: item.quantity) { _, newValue in
+                quantityText = "\(newValue)"
+            }
+            .onChange(of: quantityText) { _, newValue in
+                let trimmed = newValue.filter(\.isNumber)
+                if trimmed != newValue { quantityText = trimmed }
+                if let qty = Int(trimmed), qty >= 1 {
+                    onQuantityChange(qty)
+                }
+            }
 
             Rectangle()
-                .fill(Color(.separator))
+                .fill(AppTheme.border)
                 .frame(width: 1, height: 20)
 
-            Text(item.category)
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
-                .frame(width: CartTableLayout.brandWidth, alignment: .leading)
-                .lineLimit(1)
+            Button(action: onEdit) {
+                Text(item.displayBrand)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .frame(width: CartTableLayout.brandWidth, alignment: .leading)
+                    .lineLimit(1)
+            }
+            .buttonStyle(.plain)
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 10)

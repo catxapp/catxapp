@@ -24,6 +24,7 @@ struct SaveCartSheet: View {
                         .padding(.vertical, 10)
                         .background(Color(.secondarySystemBackground))
                         .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                        .appBorder(cornerRadius: 10)
                 }
 
                 if let validationMessage {
@@ -59,7 +60,7 @@ struct SaveCartSheet: View {
     private func submit() {
         let trimmed = cartName.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else {
-            validationMessage = "Enter a cart name."
+            validationMessage = L("Enter a cart name.")
             return
         }
         validationMessage = nil

@@ -1,0 +1,192 @@
+{
+  "source": "/Users/qf/Documents/catxapp/catxapp/Views/HomeView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Pricing",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "Type a full or partial code from your catalog.",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 265
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading catalog…",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search converters",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 263
+        }
+      },
+      {
+        "comment": "",
+        "key": "Catalog is empty — delete the app and rebuild in Xcode.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Live PGM market strip locked. Subscribe to Essential to unlock.",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 357
+        }
+      },
+      {
+        "comment": "",
+        "key": "National price average %@, live market adjusted",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 378
+        }
+      },
+      {
+        "comment": "",
+        "key": "National price average locked. Subscribe to Essential to unlock.",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 403
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld day%@ left in free trial",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld free lookup%@ left this week",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 99
+        }
+      },
+      {
+        "comment": "",
+        "key": "Free lookups used — subscribe to continue",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 103
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter code or brand",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 171
+        }
+      },
+      {
+        "comment": "",
+        "key": "Recent",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 273
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pt · Pd · Rh",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 335
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unlock",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 340
+        }
+      },
+      {
+        "comment": "",
+        "key": "Live PGM",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 329
+        }
+      },
+      {
+        "comment": "",
+        "key": "Market",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 325
+        }
+      },
+      {
+        "comment": "",
+        "key": "National Price Average",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 362
+        }
+      },
+      {
+        "comment": "",
+        "key": "· live",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 367
+        }
+      },
+      {
+        "comment": "",
+        "key": "National Price Average",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 387
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unlock",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 390
+        }
+      },
+      {
+        "comment": "",
+        "key": "|",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 577
+        }
+      }
+    ]
+  },
+  "version": 1
+}

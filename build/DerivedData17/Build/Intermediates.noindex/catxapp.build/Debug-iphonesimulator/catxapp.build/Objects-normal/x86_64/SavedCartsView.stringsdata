@@ -1,0 +1,152 @@
+{
+  "source": "/Users/qf/Documents/catxapp/catxapp/Views/SavedCartsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Saved Carts",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "Load cart?",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete saved cart?",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save your active cart to keep a named snapshot.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "No saved carts",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld item%@ · %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "Preview",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Load cart",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Download PDF",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Generate Invoice",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 106
+        }
+      },
+      {
+        "comment": "",
+        "key": "Load",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "This will load the saved cart into your active cart.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 118
+        }
+      },
+      {
+        "comment": "",
+        "key": "This will replace your current active cart with the saved cart.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 127
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete \"%@\" permanently?",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 138
+        }
+      }
+    ]
+  },
+  "version": 1
+}

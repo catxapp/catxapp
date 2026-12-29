@@ -8,6 +8,7 @@ struct SavedCartsView: View {
     @State private var cartToLoad: SavedCart?
     @State private var cartToDelete: SavedCart?
     @State private var pdfShareItem: PDFShareItem?
+    @State private var invoiceCart: SavedCart?
 
     var body: some View {
         Group {
@@ -24,7 +25,7 @@ struct SavedCartsView: View {
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(savedCart.name)
                                     .font(.headline)
-                                Text("\(savedCart.items.count) item\(savedCart.items.count == 1 ? "" : "s") · \(PriceCalculator.formatted(savedCart.total))")
+                                Text("\(savedCart.items.count) items · \(PriceCalculator.formatted(savedCart.total))")
                                     .font(.subheadline)
                                     .foregroundStyle(.secondary)
                                 Text(savedCart.savedAt.formatted(date: .abbreviated, time: .shortened))
@@ -32,7 +33,7 @@ struct SavedCartsView: View {
                                     .foregroundStyle(.secondary)
                             }
 
-                            ScrollView(.horizontal, showsIndicators: false) {
+                            VStack(alignment: .leading, spacing: 8) {
                                 HStack(spacing: 8) {
                                     Button("Preview") {
                                         previewCart = savedCart
@@ -43,9 +44,24 @@ struct SavedCartsView: View {
                                         cartToLoad = savedCart
                                     }
                                     .buttonStyle(.borderedProminent)
+                                }
 
+                                HStack(spacing: 8) {
                                     Button("Download PDF") {
                                         exportPDF(savedCart)
+                                    }
+                                    .buttonStyle(.bordered)
+
+                                    Button {
+                                        guard app.requireProAccess() else { return }
+                                        app.invoiceSheetPresented = true
+                                        invoiceCart = savedCart
+                                    } label: {
+                                        if app.subscription.hasProAccess {
+                                            Text("Generate Invoice")
+                                        } else {
+                                            Text("Generate Invoice · Pro")
+                                        }
                                     }
                                     .buttonStyle(.bordered)
 
@@ -55,8 +71,8 @@ struct SavedCartsView: View {
                                     .buttonStyle(.bordered)
                                     .tint(.red)
                                 }
-                                .font(.caption)
                             }
+                            .font(.caption)
                         }
                         .padding(.vertical, 4)
                     }
@@ -67,6 +83,24 @@ struct SavedCartsView: View {
         .navigationBarTitleDisplayMode(.inline)
         .sheet(item: $previewCart) { cart in
             SavedCartPreviewSheet(savedCart: cart)
+        }
+        .sheet(item: $invoiceCart, onDismiss: {
+            app.invoiceSheetPresented = false
+            app.reviewAfterInvoiceIfNeeded()
+        }) { cart in
+            GenerateInvoiceSheet(
+                savedCart: cart,
+                onNeedCompany: {
+                    invoiceCart = nil
+                    dismiss()
+                    app.openClientsTab()
+                },
+                onGenerated: { _ in
+                    invoiceCart = nil
+                    dismiss()
+                    app.openInvoicesList()
+                }
+            )
         }
         .sheet(item: $pdfShareItem) { item in
             CartPDFShareSheet(url: item.url) {
@@ -120,11 +154,6 @@ struct SavedCartsView: View {
         guard let url = SavedCartPDFExporter.exportURL(for: savedCart) else { return }
         pdfShareItem = PDFShareItem(url: url)
     }
-}
-
-private struct PDFShareItem: Identifiable {
-    let id = UUID()
-    let url: URL
 }
 
 #Preview {

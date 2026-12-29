@@ -4,8 +4,8 @@
     "pd": 0.05,
     "rh": 0.1
   },
-  "anchorDate": "2026-06-24",
-  "anchorIndex": 2132.25,
+  "anchorDate": "2026-10-02",
+  "anchorIndex": 2334.95,
   "priceType": "bid",
   "indexFormula": "index = (wPt \u00d7 Pt) + (wPd \u00d7 Pd) + (wRh \u00d7 Rh)",
   "livePriceFormula": "livePrice = anchorPrice \u00d7 (currentIndex \u00f7 anchorIndex)",
@@ -24,6 +24,16 @@
       "pt": 1571.0,
       "pd": 1138.0,
       "rh": 7400.0
+    },
+    "2026-08-06": {
+      "pt": 1730.0,
+      "pd": 1362.0,
+      "rh": 8250.0
+    },
+    "2026-10-02": {
+      "pt": 1691.0,
+      "pd": 1152.0,
+      "rh": 8400.0
     }
   },
   "priceLists": [
@@ -56,9 +66,29 @@
         "rh": 7400.0
       },
       "kitcoNotes": "Kitco NY spot bid on June 24, 2026 (kitco.com precious metals table)."
+    },
+    {
+      "date": "2026-08-06",
+      "pdfFile": "ACC PRICE LIST 8x6x2026.pdf",
+      "kitcoSpot": {
+        "pt": 1730.0,
+        "pd": 1362.0,
+        "rh": 8250.0
+      },
+      "kitcoNotes": "Kitco NY spot bid on August 6, 2026 (kitco.com precious metals table; Pt ~$1,730, Pd ~$1,362, Rh ~$8,250)."
+    },
+    {
+      "date": "2026-10-02",
+      "pdfFile": "ACC PRICE LIST 10x2x2026.pdf",
+      "kitcoSpot": {
+        "pt": 1691.0,
+        "pd": 1152.0,
+        "rh": 8400.0
+      },
+      "kitcoNotes": "Kitco NY spot bid at the October 2, 2026 close (Pt $1,691, Pd $1,152, Rh $8,400)."
     }
   ],
-  "calibrationRMSE": 3.47,
-  "calibrationPair": "2026-06-17 \u2192 2026-06-24",
-  "matchedPairs": 10000
+  "calibrationRMSE": 22.92,
+  "calibrationPair": "2026-08-06 \u2192 2026-10-02",
+  "matchedPairs": 10144
 }

@@ -10,13 +10,17 @@ from pathlib import Path
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-PDF_PRIOR = ROOT / "source" / "pdfs" / "ACC PRICE LIST 6x17x2026.pdf"
-PDF_LATEST = ROOT / "source" / "pdfs" / "ACC PRICE LIST 6x24x2026.pdf"
+PDF_PRIOR = ROOT / "source" / "pdfs" / "ACC PRICE LIST 8x6x2026.pdf"
+PDF_LATEST = ROOT / "source" / "pdfs" / "ACC PRICE LIST 10x2x2026.pdf"
 OUT_DIR = ROOT / "catxapp" / "Resources"
 
-PRIOR_DATE = "2026-06-17"
-LATEST_DATE = "2026-06-24"
+PRIOR_DATE = "2026-08-06"
+LATEST_DATE = "2026-10-02"
 PGM_SPOTS_PATH = ROOT / "source" / "pgm_spots.json"
+
+# Metallurgical mix used in production. Unconstrained PDF-to-PDF fits can zero rhodium
+# when ACC reprices for commercial reasons; keep Rh in the live Kitco index.
+FIXED_WEIGHTS = {"pt": 0.85, "pd": 0.05, "rh": 0.1}
 
 PRICE_PATTERN = r"\$([\d,]+(?:\.\d+)?)"
 LINE = re.compile(
@@ -55,47 +59,66 @@ def extract_entries(text: str) -> dict[str, dict]:
     return entries
 
 
+def index_for(weights: dict[str, float], pgm: dict[str, float]) -> float:
+    return weights["pt"] * pgm["pt"] + weights["pd"] * pgm["pd"] + weights["rh"] * pgm["rh"]
+
+
+def rmse_for_weights(
+    prior: dict[str, dict],
+    latest: dict[str, dict],
+    prior_pgm: dict[str, float],
+    latest_pgm: dict[str, float],
+    weights: dict[str, float],
+) -> float:
+    idx_prior = index_for(weights, prior_pgm)
+    idx_latest = index_for(weights, latest_pgm)
+    if idx_prior <= 0:
+        return 1e9
+    ratio = idx_latest / idx_prior
+    errors = []
+    for code in set(prior) & set(latest):
+        a, b = prior[code]["price"], latest[code]["price"]
+        if a <= 0 or b <= 0:
+            continue
+        errors.append((a * ratio - b) ** 2)
+    if not errors:
+        return 1e9
+    return (sum(errors) / len(errors)) ** 0.5
+
+
 def calibrate_weights(
     prior: dict[str, dict],
     latest: dict[str, dict],
     prior_pgm: dict[str, float],
     latest_pgm: dict[str, float],
 ) -> tuple[dict, float, float]:
-    best_weights = {"pt": 0.75, "pd": 0.2, "rh": 0.05}
+    best_weights = dict(FIXED_WEIGHTS)
     best_rmse = 1e9
 
     for wpt_i in range(21):
         for wpd_i in range(21):
             wpt, wpd = wpt_i / 20, wpd_i / 20
             wrh = 1.0 - wpt - wpd
-            if wrh < 0 or wrh > 1:
+            if wrh < 0.05 or wrh > 1:  # keep meaningful Rh share
                 continue
 
-            idx_prior = wpt * prior_pgm["pt"] + wpd * prior_pgm["pd"] + wrh * prior_pgm["rh"]
-            idx_latest = wpt * latest_pgm["pt"] + wpd * latest_pgm["pd"] + wrh * latest_pgm["rh"]
-            ratio = idx_latest / idx_prior
-
-            errors = []
-            for code in set(prior) & set(latest):
-                a, b = prior[code]["price"], latest[code]["price"]
-                if a <= 0 or b <= 0:
-                    continue
-                pred = a * ratio
-                errors.append((pred - b) ** 2)
-
-            if not errors:
-                continue
-
-            rmse = (sum(errors) / len(errors)) ** 0.5
+            weights = {"pt": wpt, "pd": wpd, "rh": wrh}
+            rmse = rmse_for_weights(prior, latest, prior_pgm, latest_pgm, weights)
             if rmse < best_rmse:
                 best_rmse = rmse
-                best_weights = {"pt": round(wpt, 4), "pd": round(wpd, 4), "rh": round(wrh, 4)}
+                best_weights = {
+                    "pt": round(wpt, 4),
+                    "pd": round(wpd, 4),
+                    "rh": round(wrh, 4),
+                }
 
-    w = best_weights
-    anchor_index = round(
-        w["pt"] * latest_pgm["pt"] + w["pd"] * latest_pgm["pd"] + w["rh"] * latest_pgm["rh"],
-        4,
-    )
+    # Prefer production FIXED_WEIGHTS when the fit is not clearly better.
+    fixed_rmse = rmse_for_weights(prior, latest, prior_pgm, latest_pgm, FIXED_WEIGHTS)
+    if fixed_rmse <= best_rmse * 1.15:
+        best_weights = dict(FIXED_WEIGHTS)
+        best_rmse = fixed_rmse
+
+    anchor_index = round(index_for(best_weights, latest_pgm), 4)
     return best_weights, anchor_index, round(best_rmse, 2)
 
 
@@ -108,12 +131,13 @@ def main() -> None:
     prior_entries = extract_entries(prior_text)
     latest_entries = extract_entries(latest_text)
 
-    weights, anchor_index, rmse = calibrate_weights(
-        prior_entries,
-        latest_entries,
-        pgm_spots[PRIOR_DATE],
-        pgm_spots[LATEST_DATE],
-    )
+    # Catalog anchors come from the latest ACC PDF. PGM weights steer live Kitco
+    # movement after that date — keep the production metallurgy mix.
+    prior_pgm = pgm_spots[PRIOR_DATE]
+    latest_pgm = pgm_spots[LATEST_DATE]
+    weights = dict(FIXED_WEIGHTS)
+    anchor_index = round(index_for(weights, latest_pgm), 4)
+    rmse = round(rmse_for_weights(prior_entries, latest_entries, prior_pgm, latest_pgm, weights), 2)
 
     catalog_entries = [
         {

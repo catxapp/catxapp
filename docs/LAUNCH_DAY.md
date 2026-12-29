@@ -47,9 +47,10 @@ Download: https://apps.apple.com/us/app/catxapp/id6784522794
 
 • Search 20,000+ catalytic converter codes
 • Live PGM-adjusted pricing
-• Essential from $7.99/mo — unlimited code lookup & live PGM prices
-• Pro from $13.99/mo — cart, margin, saved loads & PDF export
-• 14-day free trial on Pro monthly
+• 5 free code lookups per week (no account)
+• Essential from $9.99/mo — unlimited code lookup & live PGM prices
+• Pro from $17.99/mo — cart, margin, saved loads & PDF export
+• 7-day free trial on Pro monthly
 
 https://catxapp.com
 
@@ -82,5 +83,6 @@ Thanks for joining the waitlist!
 
 ## Related docs
 
+- [`GO_TO_MARKET.md`](GO_TO_MARKET.md) — ASO, ads, release loop, weekly metrics
 - [`DOMAIN_SETUP.md`](DOMAIN_SETUP.md)
 - [`APP_STORE_CONNECT.md`](APP_STORE_CONNECT.md)

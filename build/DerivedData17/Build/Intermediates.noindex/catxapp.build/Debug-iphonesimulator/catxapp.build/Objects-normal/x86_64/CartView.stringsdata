@@ -1,0 +1,224 @@
+{
+  "source": "/Users/qf/Documents/catxapp/catxapp/Views/CartView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Cart",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete entire cart?",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Saved",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete list",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove all items from the active cart?",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pro Feature",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upgrade to Pro for cart, margin control, saved loads, invoices, and PDF export.",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cart tools are on Pro. Start a 7-day free trial, or choose Essential for unlimited lookups.",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 106
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upgrade to Pro",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start Pro Trial",
+        "location": {
+          "startingColumn": 74,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add converter manually",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search a code, or tap + to add a converter that doesn't have one.",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 247
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cart is empty",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 245
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 151
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 184
+        }
+      },
+      {
+        "comment": "",
+        "key": "Can't find the code? Add manually",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 231
+        }
+      },
+      {
+        "comment": "",
+        "key": "Active",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 293
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 348
+        }
+      },
+      {
+        "comment": "",
+        "key": "10 per page",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 365
+        }
+      },
+      {
+        "comment": "",
+        "key": "25 per page",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 366
+        }
+      },
+      {
+        "comment": "",
+        "key": "50 per page",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 367
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 370
+        }
+      },
+      {
+        "comment": "",
+        "key": "Load live market price",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 404
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete list",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 427
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 446
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%% integrity",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 589
+        }
+      }
+    ]
+  },
+  "version": 1
+}

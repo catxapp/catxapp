@@ -1,13 +1,13 @@
 import Foundation
 
-struct CatalyticConverter: Identifiable, Codable, Hashable, Sendable {
+nonisolated struct CatalyticConverter: Identifiable, Codable, Hashable, Sendable {
     var id: String { code }
     let code: String
     let category: String
     let anchorPrice: Double
 }
 
-struct CatalogDocument: Codable, Sendable {
+nonisolated struct CatalogDocument: Codable, Sendable {
     let supplier: String
     let anchorDate: String
     let entryCount: Int
@@ -56,7 +56,7 @@ struct PGMQuote: Sendable {
 struct CartItem: Identifiable, Codable, Hashable, Sendable {
     let id: UUID
     let code: String
-    let category: String
+    var category: String
     let addedAnchorPrice: Double
     let addedAt: Date
     var quantity: Int
@@ -70,6 +70,22 @@ struct CartItem: Identifiable, Codable, Hashable, Sendable {
     /// Pay price per unit after integrity adjustment.
     var effectiveUnitPrice: Double {
         unitPrice * (integrityPercent / 100)
+    }
+
+    var isManual: Bool {
+        code.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+    }
+
+    var displayCode: String {
+        isManual ? "—" : code
+    }
+
+    var displayBrand: String {
+        let trimmed = category.trimmingCharacters(in: .whitespacesAndNewlines)
+        if trimmed.isEmpty || trimmed == "Unknown" {
+            return L("Unknown")
+        }
+        return trimmed
     }
 
     init(

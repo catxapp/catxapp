@@ -28,19 +28,21 @@ Upload in App Store Connect → your app → **App Store** tab → version → *
 ### Name
 
 ```
-CatXapp
+CatXapp: Catalytic Converter
 ```
+
+(Fallback if you need a shorter name: `CatXapp`.)
 
 ### Subtitle (30 chars max)
 
 ```
-Converter Price Lookup
+Pricing & Serial Lookup
 ```
 
 ### Promotional text (optional, 170 chars)
 
 ```
-Live PGM-adjusted catalytic converter prices. Search 1,500+ codes, build carts, and control your margin. Try free for 14 days.
+Live PGM prices, carts, margin, and live chat on Pro. 7-day Pro trial on the App Store.
 ```
 
 ### Description
@@ -48,23 +50,27 @@ Live PGM-adjusted catalytic converter prices. Search 1,500+ codes, build carts, 
 ```
 CatXapp is built for scrap yards and catalytic converter buyers who need fast, reliable price lookups in the field.
 
-• Search 1,500+ ACC catalog codes — partial matches work when stamps are hard to read
+• Search 20,000+ converter codes — partial matches work when stamps are hard to read
 • Live PGM-adjusted pricing tied to platinum, palladium, and rhodium markets
-• Cart tools with gain/loss tracking and PDF export
+• Cart tools with integrity, totals, and PDF export
+• Live chat with a real person on Pro
 • Private margin setting so you control your pay price
 • Save and recall carts for repeat customers
 
-Try CatXapp Pro free for 14 days through the App Store. After your trial, Pro continues at $13.99/month unless you cancel. Essential lookup-only plans are also available from $7.99/month.
+Try CatXapp Pro free for 7 days through the App Store. After your trial, Pro continues at $17.99/month unless you cancel. Essential lookup-only plans are also available from $9.99/month. New users get 5 free code lookups per week.
 
 Prices are estimates based on catalog data and live metal markets. Always verify before buying.
 ```
 
 ### Keywords (100 chars max, comma-separated)
 
+Do not repeat name/subtitle tokens (`catalytic`, `converter`, `pricing`, `serial`, `lookup`). Astro-tuned (skip high-diff / brand terms):
+
 ```
-catalytic,converter,PGM,scrap,recycling,platinum,palladium,catalyst,prices,yard
+catalyst,scrap,value,platinum,buyer,yard,pgm,worth,palladium,rhodium,codes
 ```
 
+Full go-to-market playbook (organic-first ASO, ads sequence, weekly metrics): [`GO_TO_MARKET.md`](GO_TO_MARKET.md).
 ### Support URL
 
 ```
@@ -99,11 +105,11 @@ Complete the questionnaire — expect **4+** (no restricted content).
 **Notes for reviewer:**
 
 ```
-CatXapp offers Essential ($7.99/mo, $69.99/yr) for unlimited code lookup with live PGM prices, and Pro ($13.99/mo, $119.99/yr) for cart, margin, saved carts, and PDF export. A 14-day free trial is available on Pro monthly via StoreKit introductory offer. Users start the trial through the App Store.
+CatXapp offers a free tier (5 code lookups per week, stored locally), Essential ($9.99/mo, $79.99/yr) for unlimited code lookup with live PGM prices, and Pro ($17.99/mo, $149.99/yr) for cart, margin, saved carts, and PDF export. A 7-day free trial is available on Pro monthly via StoreKit introductory offer. Users start the trial through the App Store.
 
 To test without subscribing in a debug build: Settings → Debug → Access → Subscription Required (and set Tier as needed).
 
-To test purchase/trial: use a Sandbox account on device. Products: quantumficial.catxapp.monthly, quantumficial.catxapp.annual, quantumficial.catxapp.pro.monthly, quantumficial.catxapp.pro.annual.
+To test purchase/trial: use a Sandbox account on device. Products: quantumficial.catxapp.essential.monthly, quantumficial.catxapp.essential.annual, quantumficial.catxapp.pro.monthly, quantumficial.catxapp.pro.annual.
 
 No login required. All data stored locally on device.
 ```

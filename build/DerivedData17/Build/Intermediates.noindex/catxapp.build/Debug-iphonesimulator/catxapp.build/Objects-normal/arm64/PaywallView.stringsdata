@@ -1,0 +1,72 @@
+{
+  "source": "/Users/qf/Documents/catxapp/catxapp/Views/PaywallView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Subscribe",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Connect App Store products in App Store Connect to enable purchases. For Simulator testing, select Products.storekit in your Xcode scheme.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Close",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "7-day trial",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Restore Purchases",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 225
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pro monthly includes a 7-day free trial through the App Store. Payment is charged to your Apple ID after the trial unless you cancel earlier. Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current period. Upgrades within the same subscription group are prorated by Apple.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 234
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy Policy",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 239
+        }
+      },
+      {
+        "comment": "",
+        "key": "Support",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 240
+        }
+      }
+    ]
+  },
+  "version": 1
+}
