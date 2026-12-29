@@ -57,7 +57,11 @@ struct PaywallView: View {
 
     private var tier: SubscriptionTier {
         if app.subscription.hasLookupAccess { return .pro }
-        return pickedTier ?? .pro
+        return pickedTier ?? app.paywallFocus.tier
+    }
+
+    private var isLookupGated: Bool {
+        !app.subscription.hasLookupAccess && app.paywallFocus == .essential
     }
 
     private var billing: Billing {
@@ -132,9 +136,13 @@ struct PaywallView: View {
     }
 
     private var title: String {
-        app.subscription.hasLookupAccess
-            ? L("Upgrade to Pro")
-            : L("Upgrade")
+        if app.subscription.hasLookupAccess {
+            return L("Upgrade to Pro")
+        }
+        if isLookupGated && tier == .essential {
+            return L("Keep looking up codes")
+        }
+        return L("Upgrade")
     }
 
     private var subtitle: String {
@@ -410,6 +418,7 @@ struct PaywallView: View {
             return L("Continue")
         }
         if hasTrial(selectedProduct) { return L("Start free trial") }
+        if tier == .essential { return L("Get Essential") }
         return app.subscription.hasLookupAccess
             ? L("Upgrade to Pro")
             : L("Continue")

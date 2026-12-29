@@ -57,9 +57,16 @@ enum AccessStatus: String, CaseIterable, Identifiable, Sendable {
     }
 }
 
-enum PaywallFocus: Sendable {
+enum PaywallFocus: Equatable, Sendable {
     case essential
     case pro
+
+    var tier: SubscriptionTier {
+        switch self {
+        case .essential: .essential
+        case .pro: .pro
+        }
+    }
 }
 
 struct BillingIssue: Equatable, Sendable {
