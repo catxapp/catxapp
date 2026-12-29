@@ -55,6 +55,8 @@ ES = {
     "Back": "Atrás",
     "Next": "Siguiente",
     "Get started": "Empezar",
+    "Start 3-day trial": "Empezar prueba de 3 días",
+    "Look up a code first": "Busca un código primero",
     "rusty stamp": "sello oxidado",
     "Platinum": "Platino",
     "Palladium": "Paladio",

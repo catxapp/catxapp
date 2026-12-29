@@ -11,6 +11,8 @@ private struct OnboardingPage: Identifiable {
 
 struct OnboardingView: View {
     var onFinish: () -> Void
+    /// Called after `onFinish` when the last-page primary action starts the Pro trial.
+    var onStartTrial: () -> Void = {}
 
     @State private var page = 0
     @Environment(\.colorScheme) private var colorScheme
@@ -169,53 +171,71 @@ struct OnboardingView: View {
             .accessibilityElement(children: .ignore)
             .accessibilityLabel("Page \(page + 1) of \(pages.count)")
 
-            HStack(spacing: 12) {
-                if page > 0 {
+            VStack(spacing: 12) {
+                HStack(spacing: 12) {
+                    if page > 0 {
+                        Button {
+                            page -= 1
+                        } label: {
+                            Image(systemName: "chevron.left")
+                                .font(.body.weight(.bold))
+                                .frame(width: 56, height: 56)
+                                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                                .overlay {
+                                    RoundedRectangle(cornerRadius: 18, style: .continuous)
+                                        .strokeBorder(Color.primary.opacity(0.10), lineWidth: 1)
+                                }
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel(L("Back"))
+                        .transition(.move(edge: .leading).combined(with: .opacity))
+                    }
+
                     Button {
-                        page -= 1
+                        if isLastPage {
+                            onFinish()
+                            onStartTrial()
+                        } else {
+                            page += 1
+                        }
                     } label: {
-                        Image(systemName: "chevron.left")
-                            .font(.body.weight(.bold))
-                            .frame(width: 56, height: 56)
-                            .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-                            .overlay {
-                                RoundedRectangle(cornerRadius: 18, style: .continuous)
-                                    .strokeBorder(Color.primary.opacity(0.10), lineWidth: 1)
-                            }
+                        HStack(spacing: 8) {
+                            Text(isLastPage ? L("Start 3-day trial") : L("Next"))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.75)
+                            Image(systemName: isLastPage ? "checkmark" : "arrow.right")
+                                .font(.body.weight(.bold))
+                        }
+                        .font(.body.weight(.semibold))
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 56)
+                        .background(
+                            LinearGradient(
+                                colors: [current.accent, current.accent.opacity(0.78)],
+                                startPoint: .topLeading,
+                                endPoint: .bottomTrailing
+                            ),
+                            in: RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        )
+                        .shadow(color: current.accent.opacity(0.35), radius: 16, y: 8)
+                        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                     }
                     .buttonStyle(.plain)
-                    .accessibilityLabel(L("Back"))
-                    .transition(.move(edge: .leading).combined(with: .opacity))
                 }
 
-                Button {
-                    if isLastPage {
-                        onFinish()
-                    } else {
-                        page += 1
+                if isLastPage {
+                    Button(action: onFinish) {
+                        Text(L("Look up a code first"))
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity)
+                            .frame(minHeight: 44)
+                            .contentShape(Rectangle())
                     }
-                } label: {
-                    HStack(spacing: 8) {
-                        Text(isLastPage ? L("Get started") : L("Next"))
-                        Image(systemName: isLastPage ? "checkmark" : "arrow.right")
-                            .font(.body.weight(.bold))
-                    }
-                    .font(.body.weight(.semibold))
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .frame(height: 56)
-                    .background(
-                        LinearGradient(
-                            colors: [current.accent, current.accent.opacity(0.78)],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        in: RoundedRectangle(cornerRadius: 18, style: .continuous)
-                    )
-                    .shadow(color: current.accent.opacity(0.35), radius: 16, y: 8)
-                    .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                    .buttonStyle(.plain)
+                    .transition(.opacity)
                 }
-                .buttonStyle(.plain)
             }
         }
         .padding(.horizontal, 24)

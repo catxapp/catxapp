@@ -36,9 +36,14 @@ private struct RootView: View {
                 .opacity(isReady ? 1 : 0)
 
             if isReady, !settings.hasCompletedOnboarding {
-                OnboardingView {
-                    settings.hasCompletedOnboarding = true
-                }
+                OnboardingView(
+                    onFinish: {
+                        settings.hasCompletedOnboarding = true
+                    },
+                    onStartTrial: {
+                        app.presentPaywall(focus: .pro)
+                    }
+                )
                 .transition(.opacity)
             }
 

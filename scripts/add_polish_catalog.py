@@ -54,6 +54,8 @@ PL = {
     "Back": "Wstecz",
     "Next": "Dalej",
     "Get started": "Zaczynamy",
+    "Start 3-day trial": "Zacznij 3-dniowy okres próbny",
+    "Look up a code first": "Najpierw wyszukaj kod",
     "rusty stamp": "zardzewiały stempel",
     "Platinum": "Platyna",
     "Palladium": "Pallad",
