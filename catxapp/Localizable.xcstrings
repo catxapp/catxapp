@@ -4779,6 +4779,34 @@
         }
       }
     },
+    "Get Essential" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get Essential"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtener Esencial"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtener Esencial"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weź Podstawowy"
+          }
+        }
+      }
+    },
     "Get started" : {
       "localizations" : {
         "en" : {
@@ -5256,6 +5284,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Na razie tylko się rozglądam"
+          }
+        }
+      }
+    },
+    "Keep looking up codes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep looking up codes"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sigue buscando códigos"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sigue buscando códigos"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dalej wyszukuj kody"
           }
         }
       }
