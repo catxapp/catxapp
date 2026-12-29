@@ -5864,6 +5864,34 @@
         }
       }
     },
+    "Look up a code first" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Look up a code first"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca un código primero"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca un código primero"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Najpierw wyszukaj kod"
+          }
+        }
+      }
+    },
     "Lookups left" : {
       "localizations" : {
         "en" : {
@@ -8820,6 +8848,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pomiń"
+          }
+        }
+      }
+    },
+    "Start 3-day trial" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start 3-day trial"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empezar prueba de 3 días"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empezar prueba de 3 días"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zacznij 3-dniowy okres próbny"
           }
         }
       }
